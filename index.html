@@ -1,0 +1,1650 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cumpleaños de Mónica | Domingo 20 de Diciembre 2026</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Canvas Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        champagne: {
+                            50: '#FDFBF7',
+                            100: '#F9F3E8',
+                            200: '#F2E3CA',
+                            300: '#E8CCA2',
+                            400: '#DCB174',
+                            500: '#D4AF37',
+                            600: '#B87F3B',
+                            700: '#966230',
+                            800: '#7B502B',
+                            900: '#654226',
+                        },
+                        roseblush: {
+                            50: '#FDF8F8',
+                            100: '#FBEFEF',
+                            200: '#F6DCDC',
+                            300: '#EEC0C0',
+                            400: '#E29898',
+                            500: '#D37171',
+                        },
+                        midnight: {
+                            800: '#161C2E',
+                            900: '#0B0F19',
+                            950: '#070A12',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'shimmer': 'shimmer 2.5s linear infinite',
+                        'fade-in': 'fadeIn 0.45s ease-out forwards',
+                        'shake': 'shake 0.4s cubic-bezier(.36,.07,.19,.97) both',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-8px)' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '-200% 0' },
+                            '100%': { backgroundPosition: '200% 0' },
+                        },
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(10px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        shake: {
+                            '10%, 90%': { transform: 'translate3d(-1px, 0, 0)' },
+                            '20%, 80%': { transform: 'translate3d(2px, 0, 0)' },
+                            '30%, 50%, 70%': { transform: 'translate3d(-4px, 0, 0)' },
+                            '40%, 60%': { transform: 'translate3d(4px, 0, 0)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Fondo Noche Estrellada y Destellos Dorados */
+        body {
+            background-color: #0b0f19;
+            background-image: 
+                radial-gradient(circle at 15% 20%, rgba(212, 175, 55, 0.14) 0%, transparent 45%),
+                radial-gradient(circle at 85% 80%, rgba(211, 113, 113, 0.10) 0%, transparent 45%),
+                radial-gradient(circle at 50% 50%, #111827 0%, #0b0f19 100%);
+            min-height: 100vh;
+        }
+
+        .gold-border-gradient {
+            background: linear-gradient(135deg, rgba(232, 204, 162, 0.55), rgba(212, 175, 55, 0.2), rgba(232, 204, 162, 0.55));
+            padding: 1.5px;
+        }
+
+        .card-glass {
+            background: linear-gradient(180deg, rgba(253, 251, 247, 0.99) 0%, rgba(249, 243, 232, 0.97) 100%);
+            box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.75), 0 0 35px rgba(212, 175, 55, 0.18);
+        }
+
+        .gold-text-gradient {
+            background: linear-gradient(135deg, #966230 0%, #D4AF37 50%, #B87F3B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .btn-gold-shimmer {
+            background: linear-gradient(110deg, #B87F3B 0%, #D4AF37 45%, #E8CCA2 50%, #D4AF37 55%, #B87F3B 100%);
+            background-size: 200% 100%;
+            animation: shimmer 4s infinite linear;
+        }
+
+        /* Partículas doradas de fondo */
+        .sparkle {
+            position: fixed;
+            border-radius: 50%;
+            pointer-events: none;
+            background: radial-gradient(circle, #E8CCA2 0%, rgba(212, 175, 55, 0) 70%);
+            animation: pulseSparkle var(--duration, 4s) ease-in-out infinite;
+            opacity: 0;
+            z-index: 0;
+        }
+
+        @keyframes pulseSparkle {
+            0%, 100% { opacity: 0; transform: scale(0.5); }
+            50% { opacity: var(--max-opacity, 0.55); transform: scale(1.2); }
+        }
+    </style>
+</head>
+<body class="font-sans text-stone-800 antialiased selection:bg-champagne-200 selection:text-champagne-900 relative overflow-x-hidden">
+
+    <!-- Contenedor de partículas doradas decorativas -->
+    <div id="sparkles-container" aria-hidden="true"></div>
+
+    <!-- Notificación Toast Flotante -->
+    <div id="toast-notification" style="z-index: 10000;" class="fixed top-5 left-1/2 -translate-x-1/2 transform -translate-y-28 opacity-0 transition-all duration-300 pointer-events-none w-[90%] max-w-md">
+        <div class="bg-midnight-900/95 backdrop-blur-md text-champagne-100 border border-champagne-400/50 px-4 py-3.5 rounded-2xl shadow-2xl flex items-center gap-3">
+            <div id="toast-icon" class="w-8 h-8 rounded-full bg-champagne-500/20 flex items-center justify-center text-champagne-300 shrink-0">
+                <i class="fa-solid fa-sparkles"></i>
+            </div>
+            <p id="toast-message" class="text-sm font-medium leading-snug"></p>
+        </div>
+    </div>
+
+    <!-- Barra Superior de Navegación -->
+    <header class="relative z-30 max-w-4xl mx-auto px-4 pt-4 pb-2 flex items-center justify-between">
+        <div class="flex items-center gap-2 text-champagne-200/85 text-xs tracking-widest uppercase">
+            <i class="fa-solid fa-champagne-glasses text-champagne-400"></i>
+            <span>Celebración Especial</span>
+        </div>
+
+        <div class="flex items-center gap-2">
+            <button type="button" id="btn-share-link" onclick="window.copyInviteLink()" class="px-3 py-2 rounded-full bg-white/10 hover:bg-white/15 active:scale-95 text-champagne-100 text-xs font-medium backdrop-blur-sm border border-white/15 transition flex items-center gap-1.5 cursor-pointer">
+                <i class="fa-solid fa-share-nodes text-champagne-300"></i>
+                <span class="hidden sm:inline">Compartir Invitación</span>
+                <span class="sm:hidden">Compartir</span>
+            </button>
+            <button type="button" id="btn-panel-monica" onclick="window.abrirPanelMonica()" class="px-3.5 py-2 rounded-full bg-champagne-500/25 hover:bg-champagne-500/35 active:scale-95 text-champagne-100 text-xs font-semibold backdrop-blur-sm border border-champagne-400/50 transition flex items-center gap-1.5 cursor-pointer shadow-sm">
+                <i id="toggle-icon" class="fa-solid fa-lock text-champagne-300"></i>
+                <span id="toggle-text">Panel de Mónica</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- VISTA 1: INVITACIÓN DIGITAL PARA INVITADOS                            -->
+    <!-- ===================================================================== -->
+    <main id="invitation-view" class="relative z-10 max-w-xl mx-auto px-4 py-4 sm:py-8 transition-all duration-500">
+        
+        <!-- Marco Dorado Exterior -->
+        <div class="gold-border-gradient rounded-[2rem] shadow-2xl animate-fade-in">
+            <!-- Tarjeta Principal -->
+            <div class="card-glass rounded-[1.9rem] p-6 sm:p-10 relative overflow-hidden">
+                
+                <!-- Adornos esquineros SVG -->
+                <svg class="absolute top-0 left-0 w-24 h-24 text-champagne-500/25 pointer-events-none" viewBox="0 0 100 100" fill="none">
+                    <path d="M0 0 C40 0, 100 40, 100 100" stroke="currentColor" stroke-width="1"/>
+                    <path d="M0 15 C30 15, 85 45, 85 100" stroke="currentColor" stroke-width="0.75" stroke-dasharray="3 3"/>
+                    <circle cx="22" cy="22" r="3" fill="currentColor"/>
+                </svg>
+                <svg class="absolute top-0 right-0 w-24 h-24 text-champagne-500/25 pointer-events-none transform rotate-90" viewBox="0 0 100 100" fill="none">
+                    <path d="M0 0 C40 0, 100 40, 100 100" stroke="currentColor" stroke-width="1"/>
+                    <path d="M0 15 C30 15, 85 45, 85 100" stroke="currentColor" stroke-width="0.75" stroke-dasharray="3 3"/>
+                    <circle cx="22" cy="22" r="3" fill="currentColor"/>
+                </svg>
+
+                <!-- Encabezado de la Invitación -->
+                <div class="text-center space-y-3 pt-2">
+                    <div class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-gradient-to-br from-champagne-100 to-roseblush-100 border border-champagne-300/70 shadow-inner mb-1 animate-float">
+                        <i class="fa-solid fa-crown text-xl text-champagne-600"></i>
+                    </div>
+                    
+                    <p class="text-xs sm:text-sm font-semibold tracking-[0.25em] uppercase text-champagne-700">
+                        ¡Estás cordialmente invitado!
+                    </p>
+                    
+                    <h1 class="font-serif text-4xl sm:text-5xl font-bold tracking-tight text-stone-900 leading-tight">
+                        Cumpleaños de <br>
+                        <span class="gold-text-gradient italic text-5xl sm:text-6xl font-bold">Mónica</span>
+                    </h1>
+
+                    <p id="display-welcome-msg" class="text-stone-600 text-sm sm:text-base max-w-md mx-auto leading-relaxed pt-1">
+                        Acompáñame a brindar, bailar y celebrar un año más de vida rodeada de las personas que más quiero.
+                    </p>
+                </div>
+
+                <!-- Divisor Elegante -->
+                <div class="flex items-center justify-center gap-3 my-6">
+                    <div class="h-px bg-gradient-to-r from-transparent via-champagne-500 to-transparent flex-1"></div>
+                    <i class="fa-solid fa-diamond text-[10px] text-champagne-500"></i>
+                    <div class="h-px bg-gradient-to-r from-transparent via-champagne-500 to-transparent flex-1"></div>
+                </div>
+
+                <!-- Bloque Destacado de Fecha y Cuenta Regresiva -->
+                <div class="bg-white/85 rounded-2xl border border-champagne-200/90 p-4 sm:p-5 text-center shadow-sm mb-6">
+                    <p class="text-xs font-semibold uppercase tracking-widest text-champagne-600 mb-1">Reserva la fecha</p>
+                    <p class="font-serif text-2xl sm:text-3xl font-bold text-stone-800">
+                        Domingo, 20 de Diciembre
+                    </p>
+                    <p class="text-sm font-medium text-stone-500 mt-0.5">2026</p>
+
+                    <!-- Mini Contador Regresivo -->
+                    <div id="countdown-grid" class="grid grid-cols-4 gap-2 mt-4 pt-3 border-t border-champagne-100">
+                        <div class="bg-champagne-50/90 rounded-xl py-2 px-1">
+                            <span id="cd-days" class="block font-serif text-lg sm:text-xl font-bold text-champagne-700">--</span>
+                            <span class="text-[10px] uppercase tracking-wider text-stone-500">Días</span>
+                        </div>
+                        <div class="bg-champagne-50/90 rounded-xl py-2 px-1">
+                            <span id="cd-hours" class="block font-serif text-lg sm:text-xl font-bold text-champagne-700">--</span>
+                            <span class="text-[10px] uppercase tracking-wider text-stone-500">Horas</span>
+                        </div>
+                        <div class="bg-champagne-50/90 rounded-xl py-2 px-1">
+                            <span id="cd-mins" class="block font-serif text-lg sm:text-xl font-bold text-champagne-700">--</span>
+                            <span class="text-[10px] uppercase tracking-wider text-stone-500">Min</span>
+                        </div>
+                        <div class="bg-champagne-50/90 rounded-xl py-2 px-1">
+                            <span id="cd-secs" class="block font-serif text-lg sm:text-xl font-bold text-champagne-700">--</span>
+                            <span class="text-[10px] uppercase tracking-wider text-stone-500">Seg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Detalles del Evento (Hora, Lugar, Vestimenta) -->
+                <div class="space-y-3.5 mb-7">
+                    <!-- Hora -->
+                    <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-white/75 border border-champagne-200/70">
+                        <div class="w-10 h-10 rounded-xl bg-champagne-100 text-champagne-700 flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fa-regular fa-clock text-lg"></i>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <p class="text-xs font-semibold uppercase tracking-wider text-stone-400">Hora de Recepción</p>
+                            <p id="display-time" class="text-base font-semibold text-stone-800">7:00 PM (19:00 hrs)</p>
+                            <button type="button" onclick="window.downloadICS()" class="mt-1.5 inline-flex items-center gap-1.5 text-xs font-semibold text-champagne-700 hover:text-champagne-800 underline decoration-champagne-300 underline-offset-2 cursor-pointer">
+                                <i class="fa-regular fa-calendar-plus"></i>
+                                Agregar a mi calendario (.ics)
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Lugar -->
+                    <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-white/75 border border-champagne-200/70">
+                        <div class="w-10 h-10 rounded-xl bg-roseblush-100 text-roseblush-500 flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fa-solid fa-location-dot text-lg"></i>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <p class="text-xs font-semibold uppercase tracking-wider text-stone-400">Lugar del Evento</p>
+                            <p id="display-venue" class="text-base font-semibold text-stone-800">Salón Jardín Los Laureles</p>
+                            <p id="display-address" class="text-xs text-stone-500 mt-0.5">Av. de las Palmas #420, Zona Residencial</p>
+                            <a id="display-map-link" href="https://maps.google.com/?q=Salón+Jardín+Los+Laureles" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-midnight-900 hover:bg-midnight-800 text-white text-xs font-medium transition">
+                                <i class="fa-solid fa-map-location-dot text-champagne-400"></i>
+                                Cómo llegar (Google Maps)
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Código de Vestimenta -->
+                    <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-white/75 border border-champagne-200/70">
+                        <div class="w-10 h-10 rounded-xl bg-champagne-100 text-champagne-700 flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fa-solid fa-user-tie text-lg"></i>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <p class="text-xs font-semibold uppercase tracking-wider text-stone-400">Código de Vestimenta</p>
+                            <p id="display-dresscode" class="text-base font-semibold text-stone-800">Casual Elegante</p>
+                            <p class="text-xs text-stone-500 mt-0.5">¡Ven listo para disfrutar y tomarnos muchas fotos!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ========================================================= -->
+                <!-- SECCIÓN INTERACTIVA DE CONFIRMACIÓN (RSVP)                -->
+                <!-- ========================================================= -->
+                <div id="rsvp-section" class="pt-2">
+                    
+                    <!-- Estado A: Botones Iniciales de Acción -->
+                    <div id="rsvp-initial-buttons" class="space-y-3">
+                        <p class="text-center text-sm font-medium text-stone-600 mb-3">
+                            Por favor confirma tu asistencia para reservar tu lugar:
+                        </p>
+                        
+                        <button type="button" onclick="window.openRSVPForm('yes')" class="w-full py-4 px-6 rounded-2xl btn-gold-shimmer text-white font-bold text-base sm:text-lg shadow-lg shadow-champagne-600/30 hover:shadow-xl hover:scale-[1.01] active:scale-[0.99] transition flex items-center justify-center gap-2.5 cursor-pointer">
+                            <i class="fa-solid fa-circle-check text-xl"></i>
+                            <span>¡Sí, asistiré a celebrar!</span>
+                        </button>
+
+                        <button type="button" onclick="window.openRSVPForm('no')" class="w-full py-3 px-5 rounded-2xl bg-white hover:bg-stone-50 text-stone-600 font-medium text-sm border border-stone-200 hover:border-stone-300 active:scale-[0.99] transition flex items-center justify-center gap-2 cursor-pointer">
+                            <i class="fa-regular fa-circle-xmark text-stone-400"></i>
+                            <span>Lo siento, no podré asistir</span>
+                        </button>
+                    </div>
+
+                    <!-- Estado B: Formulario Desplegable de Registro -->
+                    <form id="rsvp-form" onsubmit="window.submitRSVP(event)" class="hidden bg-white rounded-2xl border-2 border-champagne-300 p-5 shadow-inner space-y-4 animate-fade-in">
+                        <div class="flex items-center justify-between border-b border-stone-100 pb-3">
+                            <div class="flex items-center gap-2">
+                                <span id="form-badge-icon" class="w-7 h-7 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-sm">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                                <h3 id="form-title" class="font-serif text-lg font-bold text-stone-800">Confirmar Asistencia</h3>
+                            </div>
+                            <button type="button" onclick="window.cancelRSVPForm()" class="text-stone-400 hover:text-stone-600 p-1 text-sm cursor-pointer">
+                                <i class="fa-solid fa-xmark text-lg"></i>
+                            </button>
+                        </div>
+
+                        <input type="hidden" id="rsvp-status-input" value="yes">
+
+                        <!-- Nombre Completo -->
+                        <div>
+                            <label for="guest-name" class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">
+                                Tu Nombre Completo <span class="text-rose-500">*</span>
+                            </label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-stone-400">
+                                    <i class="fa-regular fa-user"></i>
+                                </span>
+                                <input type="text" id="guest-name" required placeholder="Ej. Sofía Hernández" 
+                                    class="w-full pl-10 pr-4 py-3 rounded-xl border border-stone-200 focus:border-champagne-500 focus:ring-2 focus:ring-champagne-200 outline-none text-sm text-stone-800 bg-stone-50/50 transition">
+                            </div>
+                        </div>
+
+                        <!-- Selector de Acompañantes (Solo visible si asiste) -->
+                        <div id="companions-field">
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">
+                                ¿Cuántas personas asisten en total?
+                            </label>
+                            <div class="grid grid-cols-4 gap-2" id="companions-selector">
+                                <button type="button" onclick="window.selectCompanions(0)" data-comp="0" class="comp-btn py-2.5 px-2 rounded-xl border-2 border-champagne-500 bg-champagne-50 text-champagne-800 font-semibold text-xs text-center transition cursor-pointer">
+                                    Solo yo<br><span class="text-[10px] font-normal opacity-75">(1 persona)</span>
+                                </button>
+                                <button type="button" onclick="window.selectCompanions(1)" data-comp="1" class="comp-btn py-2.5 px-2 rounded-xl border border-stone-200 bg-white text-stone-600 font-medium text-xs text-center hover:border-champagne-300 transition cursor-pointer">
+                                    + 1<br><span class="text-[10px] font-normal opacity-75">(2 personas)</span>
+                                </button>
+                                <button type="button" onclick="window.selectCompanions(2)" data-comp="2" class="comp-btn py-2.5 px-2 rounded-xl border border-stone-200 bg-white text-stone-600 font-medium text-xs text-center hover:border-champagne-300 transition cursor-pointer">
+                                    + 2<br><span class="text-[10px] font-normal opacity-75">(3 personas)</span>
+                                </button>
+                                <button type="button" onclick="window.selectCompanions(3)" data-comp="3" class="comp-btn py-2.5 px-2 rounded-xl border border-stone-200 bg-white text-stone-600 font-medium text-xs text-center hover:border-champagne-300 transition cursor-pointer">
+                                    + 3<br><span class="text-[10px] font-normal opacity-75">(4 personas)</span>
+                                </button>
+                            </div>
+                            <input type="hidden" id="guest-companions" value="0">
+                        </div>
+
+                        <!-- Mensaje para Mónica -->
+                        <div>
+                            <label for="guest-message" class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">
+                                Mensaje o felicitación para Mónica <span class="text-stone-400 font-normal lowercase">(opcional)</span>
+                            </label>
+                            <textarea id="guest-message" rows="2" placeholder="¡Muchas felicidades Mónica! Qué emoción celebrar contigo..." 
+                                class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:border-champagne-500 focus:ring-2 focus:ring-champagne-200 outline-none text-sm text-stone-800 bg-stone-50/50 transition resize-none"></textarea>
+                        </div>
+
+                        <!-- Botones del Formulario -->
+                        <div class="flex items-center gap-2.5 pt-1">
+                            <button type="button" onclick="window.cancelRSVPForm()" class="px-4 py-3 rounded-xl border border-stone-200 text-stone-600 hover:bg-stone-50 text-sm font-medium transition cursor-pointer">
+                                Cancelar
+                            </button>
+                            <button type="submit" id="btn-submit-rsvp" class="flex-1 py-3 px-5 rounded-xl bg-champagne-600 hover:bg-champagne-700 text-white font-semibold text-sm shadow-md transition flex items-center justify-center gap-2 cursor-pointer">
+                                <span>Registrar mi respuesta</span>
+                                <i class="fa-solid fa-paper-plane text-xs"></i>
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Estado C: Pase Digital Confirmado (Después de enviar) -->
+                    <div id="rsvp-success-pass" class="hidden animate-fade-in">
+                        <div class="bg-gradient-to-br from-midnight-900 to-midnight-800 text-champagne-50 rounded-2xl p-5 sm:p-6 border border-champagne-400/50 shadow-xl relative overflow-hidden">
+                            <div class="flex items-center justify-between border-b border-dashed border-champagne-400/30 pb-4 mb-4">
+                                <div>
+                                    <span id="pass-status-badge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 mb-1.5">
+                                        <i class="fa-solid fa-check-circle"></i> Asistencia Confirmada
+                                    </span>
+                                    <h3 id="pass-guest-name" class="font-serif text-xl sm:text-2xl font-bold text-white">Nombre del Invitado</h3>
+                                </div>
+                                <div class="w-12 h-12 rounded-xl bg-champagne-500/20 border border-champagne-400/40 flex flex-col items-center justify-center text-champagne-300 shrink-0">
+                                    <span class="text-[10px] uppercase">Pase</span>
+                                    <span id="pass-total-people" class="font-serif text-lg font-bold text-white">1</span>
+                                </div>
+                            </div>
+
+                            <p id="pass-subtext" class="text-xs sm:text-sm text-champagne-200/90 leading-relaxed mb-4">
+                                ¡Gracias por confirmar! Tu lugar está reservado para celebrar el cumpleaños de Mónica el <strong>20 de diciembre</strong>.
+                            </p>
+
+                            <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-white/10 text-xs">
+                                <span class="text-champagne-300/70 font-mono" id="pass-code">ID: #MONICA-2026</span>
+                                <button type="button" onclick="window.resetRSVPToRegisterAnother()" class="text-champagne-300 hover:text-white underline underline-offset-2 font-medium cursor-pointer">
+                                    Registrar a otra persona
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Pie de página discreto -->
+        <p class="text-center text-champagne-200/40 text-xs mt-6">
+            Invitación Digital &bull; Cumpleaños de Mónica &bull; 20 de Diciembre 2026
+        </p>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- VISTA 2: PANEL DE ORGANIZADORA (MÓNICA)                               -->
+    <!-- ===================================================================== -->
+    <section id="admin-view" class="hidden relative z-10 max-w-4xl mx-auto px-4 py-4 sm:py-8 animate-fade-in">
+        
+        <div class="bg-white/95 backdrop-blur-md rounded-3xl shadow-2xl border border-champagne-200 overflow-hidden">
+            
+            <!-- Cabecera del Panel -->
+            <div class="bg-midnight-900 text-white p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-champagne-500/30">
+                <div>
+                    <div class="inline-flex items-center gap-2 text-champagne-400 text-xs font-semibold uppercase tracking-widest mb-1">
+                        <i class="fa-solid fa-crown"></i>
+                        <span>Panel de Anfitriona</span>
+                    </div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white">Invitados de Mónica</h2>
+                    <p class="text-xs text-champagne-200/75 mt-1">Gestión en tiempo real &bull; Domingo 20 de Diciembre 2026</p>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2 self-start sm:self-center">
+                    <button type="button" onclick="window.lockAdminPanel()" class="px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-champagne-200 border border-white/15 text-xs sm:text-sm font-medium transition flex items-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-lock text-champagne-300"></i>
+                        <span>Bloquear panel</span>
+                    </button>
+                    <button type="button" onclick="window.exitAdminToInvitation()" class="px-4 py-2.5 rounded-xl bg-champagne-500 hover:bg-champagne-600 text-midnight-950 text-xs sm:text-sm font-bold transition flex items-center gap-2 shadow-md cursor-pointer">
+                        <i class="fa-solid fa-eye"></i>
+                        <span>Ver Invitación</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Pestañas Internas del Panel -->
+            <div class="flex border-b border-stone-200 bg-stone-50 px-6 pt-3 gap-4 overflow-x-auto">
+                <button type="button" id="tab-guests" onclick="window.switchAdminTab('guests')" class="pb-3 px-1 text-sm font-semibold border-b-2 border-champagne-600 text-champagne-800 flex items-center gap-2 transition whitespace-nowrap cursor-pointer">
+                    <i class="fa-solid fa-users"></i>
+                    <span>Lista de Invitados</span>
+                </button>
+                <button type="button" id="tab-settings" onclick="window.switchAdminTab('settings')" class="pb-3 px-1 text-sm font-medium border-b-2 border-transparent text-stone-500 hover:text-stone-800 flex items-center gap-2 transition whitespace-nowrap cursor-pointer">
+                    <i class="fa-solid fa-sliders"></i>
+                    <span>Editar Detalles del Evento</span>
+                </button>
+            </div>
+
+            <!-- SUB-VISTA A: LISTA DE INVITADOS Y ESTADÍSTICAS -->
+            <div id="admin-content-guests" class="p-6 sm:p-8 space-y-6">
+                
+                <!-- Tarjetas de Resumen (KPIs) -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+                    <div class="bg-emerald-50/80 border border-emerald-200/80 rounded-2xl p-4">
+                        <div class="flex items-center justify-between text-emerald-600 mb-1">
+                            <span class="text-xs font-semibold uppercase tracking-wider">Total Personas</span>
+                            <i class="fa-solid fa-user-check"></i>
+                        </div>
+                        <p id="stat-total-attending" class="font-serif text-3xl font-bold text-emerald-900">0</p>
+                        <p class="text-[11px] text-emerald-700 mt-0.5">Con acompañantes</p>
+                    </div>
+
+                    <div class="bg-champagne-50 border border-champagne-200 rounded-2xl p-4">
+                        <div class="flex items-center justify-between text-champagne-700 mb-1">
+                            <span class="text-xs font-semibold uppercase tracking-wider">Confirmados</span>
+                            <i class="fa-solid fa-envelope-open-text"></i>
+                        </div>
+                        <p id="stat-yes-groups" class="font-serif text-3xl font-bold text-champagne-900">0</p>
+                        <p class="text-[11px] text-champagne-700 mt-0.5">Invitados principales</p>
+                    </div>
+
+                    <div class="bg-rose-50/70 border border-rose-200/70 rounded-2xl p-4">
+                        <div class="flex items-center justify-between text-rose-500 mb-1">
+                            <span class="text-xs font-semibold uppercase tracking-wider">No asisten</span>
+                            <i class="fa-solid fa-user-xmark"></i>
+                        </div>
+                        <p id="stat-declined" class="font-serif text-3xl font-bold text-rose-900">0</p>
+                        <p class="text-[11px] text-rose-700 mt-0.5">Declinaciones</p>
+                    </div>
+
+                    <div class="bg-purple-50/70 border border-purple-200/70 rounded-2xl p-4">
+                        <div class="flex items-center justify-between text-purple-600 mb-1">
+                            <span class="text-xs font-semibold uppercase tracking-wider">Mensajes</span>
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <p id="stat-messages" class="font-serif text-3xl font-bold text-purple-900">0</p>
+                        <p class="text-[11px] text-purple-700 mt-0.5">Felicitaciones</p>
+                    </div>
+                </div>
+
+                <!-- Barra de Herramientas (Búsqueda, Filtro y Exportar) -->
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pt-2">
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 flex-1">
+                        <div class="relative flex-1 max-w-xs">
+                            <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-stone-400">
+                                <i class="fa-solid fa-magnifying-glass text-xs"></i>
+                            </span>
+                            <input type="text" id="search-guest" oninput="window.renderGuestsTable()" placeholder="Buscar invitado..." 
+                                class="w-full pl-8 pr-3 py-2 rounded-xl border border-stone-200 text-xs sm:text-sm text-stone-700 bg-white outline-none focus:border-champagne-500">
+                        </div>
+
+                        <select id="filter-status" onchange="window.renderGuestsTable()" class="px-3.5 py-2 rounded-xl border border-stone-200 text-xs sm:text-sm font-medium text-stone-700 bg-white outline-none focus:border-champagne-500">
+                            <option value="all">Todos los registros</option>
+                            <option value="yes">Solo confirmados (Sí)</option>
+                            <option value="no">Solo no asisten (No)</option>
+                        </select>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button type="button" onclick="window.copyListForWhatsApp()" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition flex items-center gap-1.5 shadow-sm cursor-pointer">
+                            <i class="fa-brands fa-whatsapp text-sm"></i>
+                            <span>Copiar lista para WhatsApp</span>
+                        </button>
+                        <button type="button" onclick="window.exportCSV()" class="px-3.5 py-2 rounded-xl bg-midnight-900 hover:bg-midnight-800 text-white text-xs font-semibold transition flex items-center gap-1.5 shadow-sm cursor-pointer">
+                            <i class="fa-solid fa-file-csv text-sm text-champagne-400"></i>
+                            <span>Descargar Excel (CSV)</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Tabla / Lista de Invitados -->
+                <div class="border border-stone-200 rounded-2xl overflow-hidden bg-white">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-stone-50 border-b border-stone-200 text-[11px] font-bold uppercase tracking-wider text-stone-500">
+                                    <th class="py-3.5 px-4">Invitado</th>
+                                    <th class="py-3.5 px-4">Estado</th>
+                                    <th class="py-3.5 px-4 text-center">Lugares</th>
+                                    <th class="py-3.5 px-4">Mensaje para Mónica</th>
+                                    <th class="py-3.5 px-4 text-right">Acción</th>
+                                </tr>
+                            </thead>
+                            <tbody id="guests-table-body" class="divide-y divide-stone-100 text-sm">
+                                <tr>
+                                    <td colspan="5" class="py-10 text-center text-stone-400 text-sm">
+                                        Aún no hay invitados registrados.
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SUB-VISTA B: EDITAR DETALLES DEL EVENTO Y CONTRASEÑA -->
+            <div id="admin-content-settings" class="hidden p-6 sm:p-8">
+                <form onsubmit="window.saveEventSettings(event)" class="max-w-xl space-y-5">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-stone-800">Personalizar Información de la Fiesta</h3>
+                        <p class="text-xs text-stone-500 mt-0.5">Los cambios se actualizarán al instante en el enlace de todos tus invitados.</p>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Mensaje de Bienvenida</label>
+                        <textarea id="edit-welcome" rows="2" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:border-champagne-500 outline-none text-sm text-stone-800"></textarea>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Hora del Evento</label>
+                            <input type="text" id="edit-time" placeholder="Ej. 7:00 PM (19:00 hrs)" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:border-champagne-500 outline-none text-sm text-stone-800">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Código de Vestimenta</label>
+                            <input type="text" id="edit-dresscode" placeholder="Ej. Casual Elegante" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:border-champagne-500 outline-none text-sm text-stone-800">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Nombre del Salón o Lugar</label>
+                        <input type="text" id="edit-venue" placeholder="Ej. Salón Jardín Los Laureles" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:border-champagne-500 outline-none text-sm text-stone-800">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Dirección Exacta</label>
+                        <input type="text" id="edit-address" placeholder="Ej. Av. de las Palmas #420" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:border-champagne-500 outline-none text-sm text-stone-800">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Enlace de Google Maps</label>
+                        <input type="url" id="edit-map-link" placeholder="https://maps.google.com/..." class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:border-champagne-500 outline-none text-sm text-stone-800">
+                    </div>
+
+                    <!-- Sección de Seguridad del Panel -->
+                    <div class="pt-4 border-t border-stone-200">
+                        <div class="flex items-center gap-2 mb-1">
+                            <i class="fa-solid fa-shield-halved text-champagne-600"></i>
+                            <h4 class="font-serif text-lg font-bold text-stone-800">Seguridad del Panel</h4>
+                        </div>
+                        <p class="text-xs text-stone-500 mb-3">Personaliza la contraseña necesaria para abrir este panel de administración (predeterminada: <strong>monica2712</strong>).</p>
+                        
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Contraseña de Acceso</label>
+                            <div class="relative">
+                                <input type="password" id="edit-admin-password" placeholder="monica2712" class="w-full pl-3.5 pr-10 py-2.5 rounded-xl border border-stone-200 focus:border-champagne-500 outline-none text-sm text-stone-800">
+                                <button type="button" onclick="window.toggleInputPassword('edit-admin-password', 'icon-edit-pwd')" class="absolute inset-y-0 right-0 pr-3 flex items-center text-stone-400 hover:text-stone-600 cursor-pointer">
+                                    <i id="icon-edit-pwd" class="fa-regular fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <button type="submit" id="btn-save-settings" class="px-6 py-3 rounded-xl bg-champagne-600 hover:bg-champagne-700 text-white font-semibold text-sm shadow-md transition flex items-center gap-2 cursor-pointer">
+                            <i class="fa-solid fa-floppy-disk"></i>
+                            <span>Guardar Cambios</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL DE AUTENTICACIÓN PARA EL PANEL DE MÓNICA (Z-INDEX 9999)         -->
+    <!-- ===================================================================== -->
+    <div id="auth-modal" style="z-index: 9999; display: none;" class="fixed inset-0 bg-black/80 backdrop-blur-sm items-center justify-center p-4" onclick="if(event.target === this) window.closeAuthModal()">
+        <div id="auth-modal-card" class="bg-midnight-900 border border-champagne-400/50 rounded-3xl max-w-sm w-full p-6 sm:p-7 shadow-2xl text-champagne-50 animate-fade-in relative">
+            <button type="button" onclick="window.closeAuthModal()" class="absolute top-4 right-4 text-champagne-200/60 hover:text-white p-1.5 transition cursor-pointer">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <div class="w-14 h-14 rounded-2xl bg-champagne-500/20 border border-champagne-400/40 text-champagne-300 flex items-center justify-center mx-auto mb-4 text-2xl shadow-inner">
+                <i class="fa-solid fa-lock"></i>
+            </div>
+
+            <h3 class="font-serif text-2xl font-bold text-center text-white">Acceso Exclusivo</h3>
+            <p class="text-xs sm:text-sm text-champagne-200/80 text-center mt-1.5">
+                Ingresa la contraseña de anfitriona para administrar la lista de invitados de Mónica.
+            </p>
+
+            <form id="auth-form" onsubmit="window.verifyAdminPassword(event)" class="mt-5 space-y-4">
+                <div>
+                    <label for="password-input" class="block text-[11px] font-semibold uppercase tracking-wider text-champagne-300/90 mb-1.5">
+                        Contraseña
+                    </label>
+                    <div class="relative">
+                        <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-champagne-400/70">
+                            <i class="fa-solid fa-key text-sm"></i>
+                        </span>
+                        <input type="password" id="password-input" required autocomplete="current-password" placeholder="Ingresa tu contraseña"
+                            class="w-full pl-10 pr-10 py-3 rounded-xl bg-midnight-950 border border-champagne-400/40 focus:border-champagne-400 focus:ring-2 focus:ring-champagne-500/25 outline-none text-sm text-white placeholder-stone-500 transition">
+                        <button type="button" onclick="window.toggleInputPassword('password-input', 'icon-modal-pwd')" class="absolute inset-y-0 right-0 pr-3.5 flex items-center text-champagne-300/70 hover:text-white transition cursor-pointer">
+                            <i id="icon-modal-pwd" class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                    <p id="auth-error-msg" class="hidden text-xs text-rose-400 font-medium mt-2 flex items-center gap-1.5">
+                        <i class="fa-solid fa-circle-exclamation"></i>
+                        <span>Contraseña incorrecta. Verifica e intenta de nuevo.</span>
+                    </p>
+                </div>
+
+                <div class="flex items-center gap-2.5 pt-1">
+                    <button type="button" onclick="window.closeAuthModal()" class="px-4 py-3 rounded-xl border border-white/15 text-champagne-200/80 hover:bg-white/5 text-sm font-medium transition cursor-pointer">
+                        Cancelar
+                    </button>
+                    <button type="submit" id="btn-confirm-login" class="flex-1 py-3 px-4 rounded-xl btn-gold-shimmer text-white font-semibold text-sm shadow-lg transition flex items-center justify-center gap-2 cursor-pointer">
+                        <span>Ingresar al Panel</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal de Confirmación para Eliminar Registro -->
+    <div id="delete-modal" style="z-index: 9998; display: none;" class="fixed inset-0 bg-black/65 backdrop-blur-xs items-center justify-center p-4" onclick="if(event.target === this) window.closeDeleteModal()">
+        <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-2xl border border-stone-200 animate-fade-in">
+            <div class="w-12 h-12 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center mx-auto mb-3 text-xl">
+                <i class="fa-solid fa-trash-can"></i>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-center text-stone-800">¿Eliminar registro?</h3>
+            <p class="text-xs sm:text-sm text-stone-500 text-center mt-1.5">
+                Estás a punto de eliminar a <strong id="delete-guest-name" class="text-stone-800"></strong> de la lista. Esta acción no se puede deshacer.
+            </p>
+            <div class="flex items-center gap-2.5 mt-5">
+                <button type="button" onclick="window.closeDeleteModal()" class="flex-1 py-2.5 rounded-xl border border-stone-200 text-stone-600 hover:bg-stone-50 text-sm font-medium transition cursor-pointer">
+                    Cancelar
+                </button>
+                <button type="button" id="confirm-delete-btn" class="flex-1 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-semibold transition cursor-pointer">
+                    Sí, eliminar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- SCRIPT PRINCIPAL SÍNCRONO (FUNCIONES GLOBALES INMEDIATAS)             -->
+    <!-- ===================================================================== -->
+    <script>
+        // Estado global inmediato (sin esperar módulos asíncronos)
+        const STORAGE_PWD_KEY = 'monica_admin_password_v1';
+        const STORAGE_GUESTS_KEY = 'monica_guests_backup_v1';
+        const STORAGE_EVENT_KEY = 'monica_event_backup_v1';
+        const AUTH_SESSION_KEY = 'monica_admin_authenticated';
+
+        window.isAdminView = false;
+        window.guestsList = [];
+        window.pendingDeleteId = null;
+
+        // Cargar respaldo local inmediato para respuesta instantánea
+        function loadLocalFallbackState() {
+            try {
+                const savedGuests = localStorage.getItem(STORAGE_GUESTS_KEY);
+                if (savedGuests) {
+                    window.guestsList = JSON.parse(savedGuests);
+                }
+            } catch (e) {}
+
+            let savedEvent = {};
+            try {
+                const rawEvent = localStorage.getItem(STORAGE_EVENT_KEY);
+                if (rawEvent) savedEvent = JSON.parse(rawEvent);
+            } catch (e) {}
+
+            let savedPwd = 'monica2712';
+            try {
+                const rawPwd = localStorage.getItem(STORAGE_PWD_KEY);
+                if (rawPwd && rawPwd.trim()) savedPwd = rawPwd.trim();
+            } catch (e) {}
+
+            window.eventDetails = {
+                welcomeMsg: savedEvent.welcomeMsg || "Acompáñame a brindar, bailar y celebrar un año más de vida rodeada de las personas que más quiero.",
+                time: savedEvent.time || "7:00 PM (19:00 hrs)",
+                venue: savedEvent.venue || "Salón Jardín Los Laureles",
+                address: savedEvent.address || "Av. de las Palmas #420, Zona Residencial",
+                mapLink: savedEvent.mapLink || "https://maps.google.com/?q=Salón+Jardín+Los+Laureles",
+                dresscode: savedEvent.dresscode || "Casual Elegante",
+                adminPassword: savedEvent.adminPassword || savedPwd || "monica2712"
+            };
+        }
+
+        loadLocalFallbackState();
+
+        window.getCurrentAdminPassword = function() {
+            const pwd = (window.eventDetails && window.eventDetails.adminPassword) || 'monica2712';
+            return String(pwd).trim() || 'monica2712';
+        };
+
+        window.isAdminAuthenticated = function() {
+            try {
+                return sessionStorage.getItem(AUTH_SESSION_KEY) === 'true';
+            } catch (e) {
+                return false;
+            }
+        };
+
+        window.setAdminAuthenticated = function(state) {
+            try {
+                if (state) {
+                    sessionStorage.setItem(AUTH_SESSION_KEY, 'true');
+                } else {
+                    sessionStorage.removeItem(AUTH_SESSION_KEY);
+                }
+            } catch (e) {}
+            window.updateHeaderAdminButton();
+        };
+
+        window.updateHeaderAdminButton = function() {
+            const toggleText = document.getElementById('toggle-text');
+            const toggleIcon = document.getElementById('toggle-icon');
+            if (!toggleText || !toggleIcon) return;
+
+            if (window.isAdminView) {
+                toggleText.textContent = 'Volver a Invitación';
+                toggleIcon.className = 'fa-solid fa-envelope-open-text text-champagne-300';
+            } else {
+                toggleText.textContent = 'Panel de Mónica';
+                toggleIcon.className = window.isAdminAuthenticated()
+                    ? 'fa-solid fa-unlock text-emerald-300'
+                    : 'fa-solid fa-lock text-champagne-300';
+            }
+        };
+
+        // -----------------------------------------------------------------
+        // FUNCIÓN GLOBAL INFALIBLE PARA ABRIR EL PANEL DE MÓNICA
+        // -----------------------------------------------------------------
+        window.abrirPanelMonica = function(event) {
+            if (event) {
+                event.preventDefault();
+                event.stopPropagation();
+            }
+
+            if (window.isAdminView) {
+                window.exitAdminToInvitation();
+                return;
+            }
+
+            if (window.isAdminAuthenticated()) {
+                window.openAdminPanel();
+            } else {
+                window.openAuthModal();
+            }
+        };
+
+        window.openAuthModal = function() {
+            const modal = document.getElementById('auth-modal');
+            const input = document.getElementById('password-input');
+            const errorMsg = document.getElementById('auth-error-msg');
+            const iconPwd = document.getElementById('icon-modal-pwd');
+
+            if (!modal || !input) return;
+
+            if (errorMsg) errorMsg.classList.add('hidden');
+            input.value = '';
+            input.type = 'password';
+            if (iconPwd) iconPwd.className = 'fa-regular fa-eye';
+
+            modal.classList.remove('hidden');
+            modal.style.display = 'flex';
+            modal.style.zIndex = '9999';
+
+            setTimeout(() => {
+                input.focus();
+            }, 40);
+        };
+
+        window.closeAuthModal = function() {
+            const modal = document.getElementById('auth-modal');
+            if (modal) {
+                modal.style.display = 'none';
+                modal.classList.add('hidden');
+            }
+        };
+
+        window.verifyAdminPassword = function(e) {
+            if (e) e.preventDefault();
+            const input = document.getElementById('password-input');
+            const errorMsg = document.getElementById('auth-error-msg');
+            const card = document.getElementById('auth-modal-card');
+            
+            const entered = (input.value || '').trim();
+            const expected = window.getCurrentAdminPassword();
+
+            if (entered === expected) {
+                if (errorMsg) errorMsg.classList.add('hidden');
+                window.setAdminAuthenticated(true);
+                window.closeAuthModal();
+                window.openAdminPanel();
+                window.showToast("¡Bienvenida, Mónica! Panel desbloqueado.", "success");
+            } else {
+                if (errorMsg) errorMsg.classList.remove('hidden');
+                if (card) {
+                    card.classList.remove('animate-shake');
+                    void card.offsetWidth;
+                    card.classList.add('animate-shake');
+                }
+                input.focus();
+                input.select();
+            }
+        };
+
+        window.toggleInputPassword = function(inputId, iconId) {
+            const input = document.getElementById(inputId);
+            const icon = document.getElementById(iconId);
+            if (!input || !icon) return;
+
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.className = 'fa-regular fa-eye-slash';
+            } else {
+                input.type = 'password';
+                icon.className = 'fa-regular fa-eye';
+            }
+        };
+
+        window.openAdminPanel = function() {
+            window.isAdminView = true;
+            const invView = document.getElementById('invitation-view');
+            const adminView = document.getElementById('admin-view');
+            if (invView) invView.classList.add('hidden');
+            if (adminView) adminView.classList.remove('hidden');
+            window.updateAdminStats();
+            window.renderGuestsTable();
+            window.updateHeaderAdminButton();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+
+        window.exitAdminToInvitation = function() {
+            window.isAdminView = false;
+            const adminView = document.getElementById('admin-view');
+            const invView = document.getElementById('invitation-view');
+            if (adminView) adminView.classList.add('hidden');
+            if (invView) invView.classList.remove('hidden');
+            window.updateHeaderAdminButton();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+
+        window.lockAdminPanel = function() {
+            window.setAdminAuthenticated(false);
+            window.exitAdminToInvitation();
+            window.showToast("Panel bloqueado con contraseña.", "info");
+        };
+
+        window.switchAdminTab = function(tab) {
+            const tabGuests = document.getElementById('tab-guests');
+            const tabSettings = document.getElementById('tab-settings');
+            const contentGuests = document.getElementById('admin-content-guests');
+            const contentSettings = document.getElementById('admin-content-settings');
+
+            if (tab === 'guests') {
+                tabGuests.className = "pb-3 px-1 text-sm font-semibold border-b-2 border-champagne-600 text-champagne-800 flex items-center gap-2 transition whitespace-nowrap cursor-pointer";
+                tabSettings.className = "pb-3 px-1 text-sm font-medium border-b-2 border-transparent text-stone-500 hover:text-stone-800 flex items-center gap-2 transition whitespace-nowrap cursor-pointer";
+                contentGuests.classList.remove('hidden');
+                contentSettings.classList.add('hidden');
+            } else {
+                tabSettings.className = "pb-3 px-1 text-sm font-semibold border-b-2 border-champagne-600 text-champagne-800 flex items-center gap-2 transition whitespace-nowrap cursor-pointer";
+                tabGuests.className = "pb-3 px-1 text-sm font-medium border-b-2 border-transparent text-stone-500 hover:text-stone-800 flex items-center gap-2 transition whitespace-nowrap cursor-pointer";
+                contentSettings.classList.remove('hidden');
+                contentGuests.classList.add('hidden');
+            }
+        };
+
+        // Aplicar detalles del evento en la interfaz
+        window.applyEventDetailsToUI = function() {
+            const d = window.eventDetails;
+            document.getElementById('display-welcome-msg').textContent = d.welcomeMsg;
+            document.getElementById('display-time').textContent = d.time;
+            document.getElementById('display-venue').textContent = d.venue;
+            document.getElementById('display-address').textContent = d.address;
+            document.getElementById('display-map-link').href = d.mapLink;
+            document.getElementById('display-dresscode').textContent = d.dresscode;
+
+            document.getElementById('edit-welcome').value = d.welcomeMsg;
+            document.getElementById('edit-time').value = d.time;
+            document.getElementById('edit-venue').value = d.venue;
+            document.getElementById('edit-address').value = d.address;
+            document.getElementById('edit-map-link').value = d.mapLink;
+            document.getElementById('edit-dresscode').value = d.dresscode;
+            document.getElementById('edit-admin-password').value = d.adminPassword || "monica2712";
+        };
+
+        // Actualizar métricas KPI
+        window.updateAdminStats = function() {
+            let totalAttendingPeople = 0;
+            let yesGroups = 0;
+            let declinedCount = 0;
+            let messagesCount = 0;
+
+            window.guestsList.forEach(g => {
+                if (g.status === 'yes') {
+                    yesGroups++;
+                    totalAttendingPeople += (Number(g.totalPeople) || 1);
+                } else {
+                    declinedCount++;
+                }
+                if (g.message && g.message.trim().length > 0) {
+                    messagesCount++;
+                }
+            });
+
+            document.getElementById('stat-total-attending').textContent = totalAttendingPeople;
+            document.getElementById('stat-yes-groups').textContent = yesGroups;
+            document.getElementById('stat-declined').textContent = declinedCount;
+            document.getElementById('stat-messages').textContent = messagesCount;
+        };
+
+        function escapeHTML(str) {
+            return String(str || '').replace(/[&<>'"]/g, tag => ({
+                '&': '&amp;',
+                '<': '&lt;',
+                '>': '&gt;',
+                "'": '&#39;',
+                '"': '&quot;'
+            }[tag]));
+        }
+
+        // Renderizar tabla de invitados con búsqueda y filtro
+        window.renderGuestsTable = function() {
+            const tbody = document.getElementById('guests-table-body');
+            if (!tbody) return;
+
+            const filterEl = document.getElementById('filter-status');
+            const searchEl = document.getElementById('search-guest');
+            const filter = filterEl ? filterEl.value : 'all';
+            const query = searchEl ? searchEl.value.trim().toLowerCase() : '';
+
+            const filtered = window.guestsList.filter(g => {
+                const matchesStatus = filter === 'all' || g.status === filter;
+                const matchesQuery = !query || 
+                    (g.name && g.name.toLowerCase().includes(query)) || 
+                    (g.message && g.message.toLowerCase().includes(query));
+                return matchesStatus && matchesQuery;
+            });
+
+            if (filtered.length === 0) {
+                tbody.innerHTML = `
+                    <tr>
+                        <td colspan="5" class="py-10 text-center text-stone-400">
+                            <i class="fa-regular fa-folder-open text-2xl mb-2 block text-stone-300"></i>
+                            Aún no hay invitados registrados que coincidan con tu búsqueda.
+                        </td>
+                    </tr>
+                `;
+                return;
+            }
+
+            tbody.innerHTML = filtered.map(guest => {
+                const isYes = guest.status === 'yes';
+                const statusBadge = isYes
+                    ? `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800"><i class="fa-solid fa-check text-[10px]"></i> Asistirá</span>`
+                    : `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-100 text-rose-800"><i class="fa-solid fa-xmark text-[10px]"></i> No asiste</span>`;
+
+                const totalP = Number(guest.totalPeople) || 1;
+                const comp = Number(guest.companions) || 0;
+                const placesText = isYes
+                    ? `<span class="font-bold text-stone-800">${totalP}</span> <span class="text-xs text-stone-400">${comp > 0 ? `(+${comp})` : '(Solo)'}</span>`
+                    : `<span class="text-stone-300">-</span>`;
+
+                const dateStr = guest.createdAt
+                    ? new Date(guest.createdAt).toLocaleDateString('es-MX', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' })
+                    : '';
+
+                const safeName = escapeHTML(guest.name);
+                const safeMsg = guest.message ? escapeHTML(guest.message) : '<span class="text-stone-300 italic text-xs">Sin mensaje</span>';
+
+                return `
+                    <tr class="hover:bg-champagne-50/40 transition">
+                        <td class="py-3.5 px-4">
+                            <p class="font-semibold text-stone-800">${safeName}</p>
+                            <p class="text-[11px] text-stone-400">${dateStr}</p>
+                        </td>
+                        <td class="py-3.5 px-4 whitespace-nowrap">${statusBadge}</td>
+                        <td class="py-3.5 px-4 text-center whitespace-nowrap">${placesText}</td>
+                        <td class="py-3.5 px-4 max-w-xs text-xs text-stone-600 leading-relaxed">${safeMsg}</td>
+                        <td class="py-3.5 px-4 text-right">
+                            <button type="button" onclick="window.promptDeleteGuest('${guest.id}', '${safeName.replace(/'/g, "\\'")}')" title="Eliminar registro" class="p-2 rounded-lg text-stone-400 hover:text-rose-600 hover:bg-rose-50 transition cursor-pointer">
+                                <i class="fa-regular fa-trash-can"></i>
+                            </button>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+        };
+
+        // Modal de eliminación
+        window.promptDeleteGuest = function(id, name) {
+            window.pendingDeleteId = id;
+            document.getElementById('delete-guest-name').textContent = name;
+            const modal = document.getElementById('delete-modal');
+            modal.classList.remove('hidden');
+            modal.style.display = 'flex';
+        };
+
+        window.closeDeleteModal = function() {
+            window.pendingDeleteId = null;
+            const modal = document.getElementById('delete-modal');
+            modal.style.display = 'none';
+            modal.classList.add('hidden');
+        };
+
+        // Exportar CSV / Excel
+        window.exportCSV = function() {
+            if (window.guestsList.length === 0) {
+                window.showToast("No hay invitados registrados para exportar.", "warning");
+                return;
+            }
+            const headers = ["Nombre", "Estado", "Acompanantes", "Total Personas", "Mensaje", "Fecha Registro"];
+            const rows = window.guestsList.map(g => [
+                `"${(g.name || '').replace(/"/g, '""')}"`,
+                g.status === 'yes' ? "Asistira" : "No asiste",
+                g.companions || 0,
+                g.totalPeople || 0,
+                `"${(g.message || '').replace(/"/g, '""')}"`,
+                g.createdAt ? `"${new Date(g.createdAt).toLocaleString('es-MX')}"` : ""
+            ]);
+
+            const csvContent = "data:text/csv;charset=utf-8,\uFEFF" + [headers.join(","), ...rows.map(e => e.join(","))].join("\n");
+            const encodedUri = encodeURI(csvContent);
+            const link = document.createElement("a");
+            link.setAttribute("href", encodedUri);
+            link.setAttribute("download", "Invitados_Cumpleanos_Monica_20Dic2026.csv");
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            window.showToast("Archivo CSV descargado para Excel.", "success");
+        };
+
+        // Copiar lista formateada para WhatsApp
+        window.copyListForWhatsApp = function() {
+            if (window.guestsList.length === 0) {
+                window.showToast("Aún no hay invitados en la lista.", "warning");
+                return;
+            }
+            const confirmed = window.guestsList.filter(g => g.status === 'yes');
+            const totalPeople = confirmed.reduce((acc, cur) => acc + (Number(cur.totalPeople) || 1), 0);
+
+            let text = `🎂 *LISTA DE INVITADOS - CUMPLEAÑOS DE MÓNICA (20 DIC)* 🥂\n`;
+            text += `✅ *Total confirmados:* ${totalPeople} personas (${confirmed.length} registros)\n\n`;
+
+            confirmed.forEach((g, idx) => {
+                const extra = g.companions > 0 ? ` (+${g.companions} acomp.)` : '';
+                text += `${idx + 1}. ${g.name}${extra}\n`;
+            });
+
+            window.copyToClipboardFallback(text, "¡Lista copiada! Pégala en tu chat de WhatsApp.");
+        };
+
+        // Control del Formulario RSVP
+        window.openRSVPForm = function(type) {
+            document.getElementById('rsvp-initial-buttons').classList.add('hidden');
+            const form = document.getElementById('rsvp-form');
+            form.classList.remove('hidden');
+
+            document.getElementById('rsvp-status-input').value = type;
+            const companionsField = document.getElementById('companions-field');
+            const formTitle = document.getElementById('form-title');
+            const badgeIcon = document.getElementById('form-badge-icon');
+
+            if (type === 'yes') {
+                companionsField.classList.remove('hidden');
+                formTitle.textContent = "¡Qué alegría! Confirma tus datos";
+                badgeIcon.className = "w-7 h-7 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-sm";
+                badgeIcon.innerHTML = '<i class="fa-solid fa-check"></i>';
+            } else {
+                companionsField.classList.add('hidden');
+                formTitle.textContent = "Registrar que no podré asistir";
+                badgeIcon.className = "w-7 h-7 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center text-sm";
+                badgeIcon.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+            }
+
+            document.getElementById('guest-name').focus();
+        };
+
+        window.cancelRSVPForm = function() {
+            document.getElementById('rsvp-form').classList.add('hidden');
+            document.getElementById('rsvp-initial-buttons').classList.remove('hidden');
+        };
+
+        window.selectCompanions = function(num) {
+            document.getElementById('guest-companions').value = num;
+            document.querySelectorAll('.comp-btn').forEach(btn => {
+                const val = parseInt(btn.getAttribute('data-comp'), 10);
+                if (val === num) {
+                    btn.className = "comp-btn py-2.5 px-2 rounded-xl border-2 border-champagne-500 bg-champagne-50 text-champagne-800 font-semibold text-xs text-center transition cursor-pointer";
+                } else {
+                    btn.className = "comp-btn py-2.5 px-2 rounded-xl border border-stone-200 bg-white text-stone-600 font-medium text-xs text-center hover:border-champagne-300 transition cursor-pointer";
+                }
+            });
+        };
+
+        window.showSuccessPass = function(record, recordId) {
+            document.getElementById('rsvp-form').classList.add('hidden');
+            const passEl = document.getElementById('rsvp-success-pass');
+            passEl.classList.remove('hidden');
+
+            document.getElementById('pass-guest-name').textContent = record.name;
+            document.getElementById('pass-code').textContent = `PASE: #${recordId}`;
+
+            const badge = document.getElementById('pass-status-badge');
+            const totalBox = document.getElementById('pass-total-people');
+            const subtext = document.getElementById('pass-subtext');
+
+            if (record.status === 'yes') {
+                badge.className = "inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 mb-1.5";
+                badge.innerHTML = '<i class="fa-solid fa-check-circle"></i> Asistencia Confirmada';
+                totalBox.textContent = record.totalPeople;
+                subtext.innerHTML = `¡Gracias por confirmar, <strong>${escapeHTML(record.name)}</strong>! Hemos reservado <strong>${record.totalPeople} ${record.totalPeople === 1 ? 'lugar' : 'lugares'}</strong> para celebrar con Mónica el <strong>20 de diciembre</strong>.`;
+            } else {
+                badge.className = "inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-rose-500/20 text-rose-300 border border-rose-400/30 mb-1.5";
+                badge.innerHTML = '<i class="fa-solid fa-heart"></i> Respuesta Registrada';
+                totalBox.textContent = '0';
+                subtext.innerHTML = `Lamentamos que no puedas acompañarnos esta vez, <strong>${escapeHTML(record.name)}</strong>. ¡Le haremos llegar tus buenos deseos a Mónica!`;
+            }
+        };
+
+        window.resetRSVPToRegisterAnother = function() {
+            document.getElementById('rsvp-success-pass').classList.add('hidden');
+            document.getElementById('guest-name').value = '';
+            document.getElementById('guest-message').value = '';
+            window.selectCompanions(0);
+            document.getElementById('rsvp-initial-buttons').classList.remove('hidden');
+        };
+
+        // Descargar .ICS para Calendario
+        window.downloadICS = function() {
+            const venue = document.getElementById('display-venue').textContent;
+            const address = document.getElementById('display-address').textContent;
+            const icsContent = [
+                'BEGIN:VCALENDAR',
+                'VERSION:2.0',
+                'PRODID:-//Cumpleanos Monica//Invitacion Digital//ES',
+                'BEGIN:VEVENT',
+                'DTSTART:20261220T190000',
+                'DTEND:20261221T010000',
+                'SUMMARY:Cumpleaños de Mónica 🎂🥂',
+                `LOCATION:${venue} - ${address}`,
+                'DESCRIPTION:¡Celebración de cumpleaños de Mónica! Código de vestimenta: Casual Elegante.',
+                'END:VEVENT',
+                'END:VCALENDAR'
+            ].join('\r\n');
+
+            const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.setAttribute('download', 'Cumpleanos_Monica_20Dic2026.ics');
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            window.showToast("Evento descargado para tu calendario.", "success");
+        };
+
+        // Copiar enlace de invitación
+        window.copyInviteLink = function() {
+            const url = window.location.href;
+            window.copyToClipboardFallback(url, "¡Enlace copiado! Listo para enviar por WhatsApp.");
+        };
+
+        window.copyToClipboardFallback = function(text, successMsg) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                window.showToast(successMsg, "success");
+            } catch (err) {
+                window.showToast("No se pudo copiar automáticamente.", "warning");
+            }
+            document.body.removeChild(textarea);
+        };
+
+        // Confeti de celebración
+        window.launchCelebrationConfetti = function() {
+            if (typeof confetti === 'function') {
+                confetti({
+                    particleCount: 90,
+                    spread: 75,
+                    origin: { y: 0.65 },
+                    colors: ['#D4AF37', '#E8CCA2', '#E29898', '#FFFFFF']
+                });
+            }
+        };
+
+        // Sistema de Notificaciones Toast
+        let toastTimeout;
+        window.showToast = function(message, type = 'info') {
+            const toast = document.getElementById('toast-notification');
+            const msgEl = document.getElementById('toast-message');
+            const iconEl = document.getElementById('toast-icon');
+            if (!toast || !msgEl || !iconEl) return;
+
+            msgEl.textContent = message;
+
+            if (type === 'success') {
+                iconEl.className = "w-8 h-8 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400 shrink-0";
+                iconEl.innerHTML = '<i class="fa-solid fa-check"></i>';
+            } else if (type === 'warning' || type === 'error') {
+                iconEl.className = "w-8 h-8 rounded-full bg-rose-500/20 flex items-center justify-center text-rose-400 shrink-0";
+                iconEl.innerHTML = '<i class="fa-solid fa-exclamation"></i>';
+            } else {
+                iconEl.className = "w-8 h-8 rounded-full bg-champagne-500/20 flex items-center justify-center text-champagne-300 shrink-0";
+                iconEl.innerHTML = '<i class="fa-solid fa-sparkles"></i>';
+            }
+
+            toast.classList.remove('-translate-y-28', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('-translate-y-28', 'opacity-0');
+            }, 3500);
+        };
+
+        // Partículas doradas y cuenta regresiva al 20 de Diciembre 2026
+        function createBackgroundSparkles() {
+            const container = document.getElementById('sparkles-container');
+            if (!container) return;
+            for (let i = 0; i < 26; i++) {
+                const el = document.createElement('div');
+                el.className = 'sparkle';
+                const size = Math.random() * 6 + 3;
+                el.style.width = `${size}px`;
+                el.style.height = `${size}px`;
+                el.style.left = `${Math.random() * 100}vw`;
+                el.style.top = `${Math.random() * 100}vh`;
+                el.style.setProperty('--duration', `${Math.random() * 4 + 3}s`);
+                el.style.setProperty('--max-opacity', `${Math.random() * 0.5 + 0.25}`);
+                el.style.animationDelay = `${Math.random() * 5}s`;
+                container.appendChild(el);
+            }
+        }
+
+        function startCountdown() {
+            const targetDate = new Date('2026-12-20T19:00:00').getTime();
+
+            function update() {
+                const now = new Date().getTime();
+                const distance = targetDate - now;
+
+                if (distance <= 0) {
+                    document.getElementById('cd-days').textContent = '00';
+                    document.getElementById('cd-hours').textContent = '00';
+                    document.getElementById('cd-mins').textContent = '00';
+                    document.getElementById('cd-secs').textContent = '00';
+                    return;
+                }
+
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const mins = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const secs = Math.floor((distance % (1000 * 60)) / 1000);
+
+                document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+                document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+                document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+                document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+            }
+
+            update();
+            setInterval(update, 1000);
+        }
+
+        // Respaldo por defecto de envío/guardado antes de que Firebase termine de cargar
+        window.submitRSVP = async function(e) {
+            e.preventDefault();
+            if (typeof window._firebaseSubmitRSVP === 'function') {
+                return window._firebaseSubmitRSVP(e);
+            }
+            const nameInput = document.getElementById('guest-name').value.trim();
+            const status = document.getElementById('rsvp-status-input').value;
+            const companions = status === 'yes' ? parseInt(document.getElementById('guest-companions').value, 10) : 0;
+            const message = document.getElementById('guest-message').value.trim();
+
+            if (!nameInput) {
+                window.showToast("Por favor escribe tu nombre completo.", "warning");
+                return;
+            }
+
+            const recordId = 'LOC-' + Math.floor(1000 + Math.random() * 9000);
+            const newRecord = {
+                id: recordId,
+                name: nameInput,
+                status: status,
+                companions: companions,
+                totalPeople: status === 'yes' ? (1 + companions) : 0,
+                message: message,
+                createdAt: Date.now()
+            };
+
+            window.guestsList.unshift(newRecord);
+            try { localStorage.setItem(STORAGE_GUESTS_KEY, JSON.stringify(window.guestsList)); } catch (err) {}
+            window.updateAdminStats();
+            window.renderGuestsTable();
+            window.showSuccessPass(newRecord, recordId);
+
+            if (status === 'yes') {
+                window.launchCelebrationConfetti();
+                window.showToast("¡Asistencia confirmada! Nos vemos el 20 de diciembre.", "success");
+            } else {
+                window.showToast("Hemos registrado tu respuesta. ¡Gracias por avisar a Mónica!", "info");
+            }
+        };
+
+        window.saveEventSettings = async function(e) {
+            e.preventDefault();
+            if (typeof window._firebaseSaveEventSettings === 'function') {
+                return window._firebaseSaveEventSettings(e);
+            }
+            const newPwd = document.getElementById('edit-admin-password').value.trim();
+            window.eventDetails = {
+                welcomeMsg: document.getElementById('edit-welcome').value.trim() || window.eventDetails.welcomeMsg,
+                time: document.getElementById('edit-time').value.trim() || window.eventDetails.time,
+                venue: document.getElementById('edit-venue').value.trim() || window.eventDetails.venue,
+                address: document.getElementById('edit-address').value.trim() || window.eventDetails.address,
+                mapLink: document.getElementById('edit-map-link').value.trim() || window.eventDetails.mapLink,
+                dresscode: document.getElementById('edit-dresscode').value.trim() || window.eventDetails.dresscode,
+                adminPassword: newPwd || window.eventDetails.adminPassword || "monica2712"
+            };
+            try {
+                localStorage.setItem(STORAGE_EVENT_KEY, JSON.stringify(window.eventDetails));
+                localStorage.setItem(STORAGE_PWD_KEY, window.eventDetails.adminPassword);
+            } catch (err) {}
+            window.applyEventDetailsToUI();
+            window.showToast("¡Detalles del evento y contraseña guardados!", "success");
+        };
+
+        // Vinculación redundante al cargar el DOM
+        document.addEventListener('DOMContentLoaded', () => {
+            createBackgroundSparkles();
+            startCountdown();
+            window.applyEventDetailsToUI();
+            window.updateAdminStats();
+            window.renderGuestsTable();
+            window.updateHeaderAdminButton();
+
+            const btnPanel = document.getElementById('btn-panel-monica');
+            if (btnPanel) {
+                btnPanel.addEventListener('click', (e) => {
+                    window.abrirPanelMonica(e);
+                });
+            }
+
+            const confirmDeleteBtn = document.getElementById('confirm-delete-btn');
+            if (confirmDeleteBtn) {
+                confirmDeleteBtn.addEventListener('click', async () => {
+                    if (!window.pendingDeleteId) return;
+                    const idToDelete = window.pendingDeleteId;
+                    window.closeDeleteModal();
+
+                    if (typeof window._firebaseDeleteGuest === 'function') {
+                        await window._firebaseDeleteGuest(idToDelete);
+                    } else {
+                        window.guestsList = window.guestsList.filter(g => g.id !== idToDelete);
+                        try { localStorage.setItem(STORAGE_GUESTS_KEY, JSON.stringify(window.guestsList)); } catch (err) {}
+                        window.updateAdminStats();
+                        window.renderGuestsTable();
+                        window.showToast("Registro eliminado de la lista.", "info");
+                    }
+                });
+            }
+
+            // Cerrar modales con tecla Escape
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    window.closeAuthModal();
+                    window.closeDeleteModal();
+                }
+            });
+        });
+    </script>
+
+    <!-- ===================================================================== -->
+    <!-- MÓDULO DE SINCRONIZACIÓN EN TIEMPO REAL CON FIREBASE FIRESTORE        -->
+    <!-- ===================================================================== -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, doc, setDoc, addDoc, deleteDoc, onSnapshot, collection } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'monica-birthday-2026';
+        let db = null;
+        let auth = null;
+        let currentUser = null;
+
+        async function initFirebase() {
+            try {
+                if (typeof __firebase_config !== 'undefined' && __firebase_config) {
+                    const firebaseConfig = JSON.parse(__firebase_config);
+                    const app = initializeApp(firebaseConfig);
+                    auth = getAuth(app);
+                    db = getFirestore(app);
+
+                    if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                        await signInWithCustomToken(auth, __initial_auth_token);
+                    } else {
+                        await signInAnonymously(auth);
+                    }
+
+                    currentUser = auth.currentUser;
+                    onAuthStateChanged(auth, (user) => {
+                        currentUser = user;
+                        if (user) {
+                            subscribeToData();
+                        }
+                    });
+                }
+            } catch (error) {
+                console.warn("Firebase no disponible, operando con respaldo local:", error);
+            }
+        }
+
+        function subscribeToData() {
+            if (!db || !currentUser) return;
+
+            // 1. Escuchar lista de invitados en tiempo real
+            const guestsColRef = collection(db, 'artifacts', appId, 'public', 'data', 'monica_rsvps');
+            onSnapshot(guestsColRef, (snapshot) => {
+                const loaded = [];
+                snapshot.forEach((docSnap) => {
+                    loaded.push({ id: docSnap.id, ...docSnap.data() });
+                });
+                loaded.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+                window.guestsList = loaded;
+                try { localStorage.setItem('monica_guests_backup_v1', JSON.stringify(loaded)); } catch (e) {}
+                window.updateAdminStats();
+                window.renderGuestsTable();
+            }, (error) => {
+                console.error("Error al escuchar invitados:", error);
+            });
+
+            // 2. Escuchar configuración del evento y contraseña en tiempo real
+            const settingsDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'monica_event_config', 'main');
+            onSnapshot(settingsDocRef, (docSnap) => {
+                if (docSnap.exists()) {
+                    const data = docSnap.data();
+                    window.eventDetails = { ...window.eventDetails, ...data };
+                    try {
+                        localStorage.setItem('monica_event_backup_v1', JSON.stringify(window.eventDetails));
+                        if (window.eventDetails.adminPassword) {
+                            localStorage.setItem('monica_admin_password_v1', window.eventDetails.adminPassword.trim());
+                        }
+                    } catch (e) {}
+                    window.applyEventDetailsToUI();
+                }
+            }, (error) => {
+                console.error("Error al escuchar configuración:", error);
+            });
+        }
+
+        // Conectar envío de RSVP a Firestore con respaldo local
+        window._firebaseSubmitRSVP = async function(e) {
+            e.preventDefault();
+            const nameInput = document.getElementById('guest-name').value.trim();
+            const status = document.getElementById('rsvp-status-input').value;
+            const companions = status === 'yes' ? parseInt(document.getElementById('guest-companions').value, 10) : 0;
+            const message = document.getElementById('guest-message').value.trim();
+
+            if (!nameInput) {
+                window.showToast("Por favor escribe tu nombre completo.", "warning");
+                return;
+            }
+
+            const submitBtn = document.getElementById('btn-submit-rsvp');
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> <span>Registrando...</span>';
+
+            const newRecord = {
+                name: nameInput,
+                status: status,
+                companions: companions,
+                totalPeople: status === 'yes' ? (1 + companions) : 0,
+                message: message,
+                createdAt: Date.now()
+            };
+
+            try {
+                let recordId = 'LOC-' + Math.floor(1000 + Math.random() * 9000);
+                if (db && currentUser) {
+                    const guestsColRef = collection(db, 'artifacts', appId, 'public', 'data', 'monica_rsvps');
+                    const docRef = await addDoc(guestsColRef, newRecord);
+                    recordId = docRef.id.slice(0, 6).toUpperCase();
+                } else {
+                    window.guestsList.unshift({ id: recordId, ...newRecord });
+                    try { localStorage.setItem('monica_guests_backup_v1', JSON.stringify(window.guestsList)); } catch (err) {}
+                    window.updateAdminStats();
+                    window.renderGuestsTable();
+                }
+
+                window.showSuccessPass(newRecord, recordId);
+
+                if (status === 'yes') {
+                    window.launchCelebrationConfetti();
+                    window.showToast("¡Asistencia confirmada! Nos vemos el 20 de diciembre.", "success");
+                } else {
+                    window.showToast("Hemos registrado tu respuesta. ¡Gracias por avisar a Mónica!", "info");
+                }
+            } catch (error) {
+                console.error("Error guardando RSVP:", error);
+                window.showToast("Hubo un problema al guardar. Intenta de nuevo.", "error");
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = '<span>Registrar mi respuesta</span> <i class="fa-solid fa-paper-plane text-xs"></i>';
+            }
+        };
+
+        // Conectar guardado de ajustes y contraseña a Firestore
+        window._firebaseSaveEventSettings = async function(e) {
+            e.preventDefault();
+            const newPwd = document.getElementById('edit-admin-password').value.trim();
+            const updated = {
+                welcomeMsg: document.getElementById('edit-welcome').value.trim() || window.eventDetails.welcomeMsg,
+                time: document.getElementById('edit-time').value.trim() || window.eventDetails.time,
+                venue: document.getElementById('edit-venue').value.trim() || window.eventDetails.venue,
+                address: document.getElementById('edit-address').value.trim() || window.eventDetails.address,
+                mapLink: document.getElementById('edit-map-link').value.trim() || window.eventDetails.mapLink,
+                dresscode: document.getElementById('edit-dresscode').value.trim() || window.eventDetails.dresscode,
+                adminPassword: newPwd || window.eventDetails.adminPassword || "monica2712"
+            };
+
+            const btn = document.getElementById('btn-save-settings');
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> <span>Guardando...</span>';
+
+            try {
+                window.eventDetails = updated;
+                try {
+                    localStorage.setItem('monica_event_backup_v1', JSON.stringify(updated));
+                    localStorage.setItem('monica_admin_password_v1', updated.adminPassword);
+                } catch (err) {}
+
+                if (db && currentUser) {
+                    const settingsDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'monica_event_config', 'main');
+                    await setDoc(settingsDocRef, updated, { merge: true });
+                }
+
+                window.applyEventDetailsToUI();
+                window.showToast("¡Detalles del evento y contraseña actualizados!", "success");
+            } catch (error) {
+                console.error("Error guardando detalles:", error);
+                window.showToast("No se pudieron guardar los cambios.", "error");
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = '<i class="fa-solid fa-floppy-disk"></i> <span>Guardar Cambios</span>';
+            }
+        };
+
+        // Conectar eliminación de registro a Firestore
+        window._firebaseDeleteGuest = async function(idToDelete) {
+            try {
+                if (db && currentUser && !String(idToDelete).startsWith('LOC-')) {
+                    const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'monica_rsvps', idToDelete);
+                    await deleteDoc(docRef);
+                } else {
+                    window.guestsList = window.guestsList.filter(g => g.id !== idToDelete);
+                    try { localStorage.setItem('monica_guests_backup_v1', JSON.stringify(window.guestsList)); } catch (err) {}
+                    window.updateAdminStats();
+                    window.renderGuestsTable();
+                }
+                window.showToast("Registro eliminado de la lista.", "info");
+            } catch (error) {
+                console.error("Error eliminando registro:", error);
+                window.showToast("Error al eliminar el registro.", "error");
+            }
+        };
+
+        initFirebase();
+    </script>
+</body>
+</html>

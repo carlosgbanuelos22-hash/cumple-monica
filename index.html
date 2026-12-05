@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cumpleaños de Mónica | Domingo 20 de Diciembre 2026</title>
+    <title>Cumpleaños de Mónica | Domingo 19 de Diciembre 2026</title>
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -232,7 +232,7 @@
                 <div class="bg-white/85 rounded-2xl border border-champagne-200/90 p-4 sm:p-5 text-center shadow-sm mb-6">
                     <p class="text-xs font-semibold uppercase tracking-widest text-champagne-600 mb-1">Reserva la fecha</p>
                     <p class="font-serif text-2xl sm:text-3xl font-bold text-stone-800">
-                        Domingo, 20 de Diciembre
+                        Domingo, 19 de Diciembre
                     </p>
                     <p class="text-sm font-medium text-stone-500 mt-0.5">2026</p>
 
@@ -415,7 +415,7 @@
                             </div>
 
                             <p id="pass-subtext" class="text-xs sm:text-sm text-champagne-200/90 leading-relaxed mb-4">
-                                ¡Gracias por confirmar! Tu lugar está reservado para celebrar el cumpleaños de Mónica el <strong>20 de diciembre</strong>.
+                                ¡Gracias por confirmar! Tu lugar está reservado para celebrar el cumpleaños de Mónica el <strong>19 de diciembre</strong>.
                             </p>
 
                             <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-white/10 text-xs">
@@ -433,7 +433,7 @@
 
         <!-- Pie de página discreto -->
         <p class="text-center text-champagne-200/40 text-xs mt-6">
-            Invitación Digital &bull; Cumpleaños de Mónica &bull; 20 de Diciembre 2026
+            Invitación Digital &bull; Cumpleaños de Mónica &bull; 19 de Diciembre 2026
         </p>
     </main>
 
@@ -452,7 +452,7 @@
                         <span>Panel de Anfitriona</span>
                     </div>
                     <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white">Invitados de Mónica</h2>
-                    <p class="text-xs text-champagne-200/75 mt-1">Gestión en tiempo real &bull; Domingo 20 de Diciembre 2026</p>
+                    <p class="text-xs text-champagne-200/75 mt-1">Gestión en tiempo real &bull; Domingo 19 de Diciembre 2026</p>
                 </div>
 
                 <div class="flex flex-wrap items-center gap-2 self-start sm:self-center">
@@ -1228,7 +1228,7 @@
 
                 if (status === 'yes') {
                     window.launchCelebrationConfetti();
-                    window.showToast("¡Asistencia confirmada! Nos vemos el 20 de diciembre.", "success");
+                    window.showToast("¡Asistencia confirmada! Nos vemos el 19 de diciembre.", "success");
                 } else {
                     window.showToast("Hemos registrado tu respuesta. ¡Gracias por avisar a Mónica!", "info");
                 }
@@ -1324,7 +1324,7 @@
             const encodedUri = encodeURI(csvContent);
             const link = document.createElement("a");
             link.setAttribute("href", encodedUri);
-            link.setAttribute("download", "Invitados_Cumpleanos_Monica_20Dic2026.csv");
+            link.setAttribute("download", "Invitados_Cumpleanos_Monica_19Dic2026.csv");
             document.body.appendChild(link);
             link.click();
             document.body.removeChild(link);
@@ -1339,7 +1339,7 @@
             const confirmed = window.guestsList.filter(g => g.status === 'yes');
             const totalPeople = confirmed.reduce((acc, cur) => acc + (Number(cur.totalPeople) || 1), 0);
 
-            let text = `🎂 *LISTA DE INVITADOS - CUMPLEAÑOS DE MÓNICA (20 DIC)* 🥂\n`;
+            let text = `🎂 *LISTA DE INVITADOS - CUMPLEAÑOS DE MÓNICA (19 DIC)* 🥂\n`;
             text += `✅ *Total confirmados:* ${totalPeople} personas (${confirmed.length} registros)\n\n`;
 
             confirmed.forEach((g, idx) => {
@@ -1408,7 +1408,7 @@
                 badge.className = "inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 mb-1.5";
                 badge.innerHTML = '<i class="fa-solid fa-check-circle"></i> Asistencia Confirmada';
                 totalBox.textContent = record.totalPeople;
-                subtext.innerHTML = `¡Gracias por confirmar, <strong>${escapeHTML(record.name)}</strong>! Hemos reservado <strong>${record.totalPeople} ${record.totalPeople === 1 ? 'lugar' : 'lugares'}</strong> para celebrar con Mónica el <strong>20 de diciembre</strong>.`;
+                subtext.innerHTML = `¡Gracias por confirmar, <strong>${escapeHTML(record.name)}</strong>! Hemos reservado <strong>${record.totalPeople} ${record.totalPeople === 1 ? 'lugar' : 'lugares'}</strong> para celebrar con Mónica el <strong>19 de diciembre</strong>.`;
             } else {
                 badge.className = "inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-rose-500/20 text-rose-300 border border-rose-400/30 mb-1.5";
                 badge.innerHTML = '<i class="fa-solid fa-heart"></i> Respuesta Registrada';
@@ -1446,7 +1446,7 @@
             const url = URL.createObjectURL(blob);
             const link = document.createElement('a');
             link.href = url;
-            link.setAttribute('download', 'Cumpleanos_Monica_20Dic2026.ics');
+            link.setAttribute('download', 'Cumpleanos_Monica_19Dic2026.ics');
             document.body.appendChild(link);
             link.click();
             document.body.removeChild(link);
@@ -1534,7 +1534,7 @@
         }
 
         function startCountdown() {
-            const targetDate = new Date('2026-12-20T19:00:00').getTime();
+            const targetDate = new Date('2026-12-19T19:00:00').getTime();
 
             function update() {
                 const now = new Date().getTime();

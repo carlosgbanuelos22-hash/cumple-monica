@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cumpleaños de Mónica | Domingo 20 de Diciembre 2026</title>
+    <title>Cumpleaños de Mónica | Sábado 19 de Diciembre 2026</title>
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -232,7 +232,7 @@
                 <div class="bg-white/85 rounded-2xl border border-champagne-200/90 p-4 sm:p-5 text-center shadow-sm mb-6">
                     <p class="text-xs font-semibold uppercase tracking-widest text-champagne-600 mb-1">Reserva la fecha</p>
                     <p id="display-date-main" class="font-serif text-2xl sm:text-3xl font-bold text-stone-800">
-                        Domingo, 20 de Diciembre
+                        Sábado, 19 de Diciembre
                     </p>
                     <p id="display-date-year" class="text-sm font-medium text-stone-500 mt-0.5">2026</p>
 
@@ -266,7 +266,7 @@
                         </div>
                         <div class="flex-1 min-w-0">
                             <p class="text-xs font-semibold uppercase tracking-wider text-stone-400">Hora de Recepción</p>
-                            <p id="display-time" class="text-base font-semibold text-stone-800">7:00 PM (19:00 hrs)</p>
+                            <p id="display-time" class="text-base font-semibold text-stone-800">5:00 PM (17:00 hrs)</p>
                             <button type="button" onclick="window.downloadICS()" class="mt-1.5 inline-flex items-center gap-1.5 text-xs font-semibold text-champagne-700 hover:text-champagne-800 underline decoration-champagne-300 underline-offset-2 cursor-pointer">
                                 <i class="fa-regular fa-calendar-plus"></i>
                                 Agregar a mi calendario (.ics)
@@ -415,7 +415,7 @@
                             </div>
 
                             <p id="pass-subtext" class="text-xs sm:text-sm text-champagne-200/90 leading-relaxed mb-4">
-                                ¡Gracias por confirmar! Tu lugar está reservado para celebrar el cumpleaños de Mónica el <strong>20 de diciembre</strong>.
+                                ¡Gracias por confirmar! Tu lugar está reservado para celebrar el cumpleaños de Mónica el <strong>19 de diciembre</strong>.
                             </p>
 
                             <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-white/10 text-xs">
@@ -432,8 +432,8 @@
         </div>
 
         <!-- Pie de página discreto -->
-        <p class="text-center text-champagne-200/40 text-xs mt-6">
-            Invitación Digital &bull; Cumpleaños de Mónica &bull; 20 de Diciembre 2026
+        <p id="footer-date-text" class="text-center text-champagne-200/40 text-xs mt-6">
+            Invitación Digital &bull; Cumpleaños de Mónica &bull; 19 de Diciembre 2026
         </p>
     </main>
 
@@ -452,7 +452,7 @@
                         <span>Panel de Anfitriona</span>
                     </div>
                     <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white">Invitados de Mónica</h2>
-                    <p id="admin-subtitle-date" class="text-xs text-champagne-200/75 mt-1">Gestión en tiempo real &bull; Domingo 20 de Diciembre 2026</p>
+                    <p id="admin-subtitle-date" class="text-xs text-champagne-200/75 mt-1">Gestión en tiempo real &bull; Sábado 19 de Diciembre 2026</p>
                 </div>
 
                 <div class="flex flex-wrap items-center gap-2 self-start sm:self-center">
@@ -592,18 +592,18 @@
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div>
                             <label for="edit-event-date" class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Fecha del Evento</label>
-                            <input type="date" id="edit-event-date" value="2026-12-20" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:border-champagne-500 outline-none text-sm text-stone-800 bg-white">
+                            <input type="date" id="edit-event-date" value="2026-12-19" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:border-champagne-500 outline-none text-sm text-stone-800 bg-white">
                         </div>
                         <div>
                             <label for="edit-event-time24" class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Hora Exacta (para contador y calendario)</label>
-                            <input type="time" id="edit-event-time24" value="19:00" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:border-champagne-500 outline-none text-sm text-stone-800 bg-white">
+                            <input type="time" id="edit-event-time24" value="17:00" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:border-champagne-500 outline-none text-sm text-stone-800 bg-white">
                         </div>
                     </div>
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div>
                             <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Texto Visible de la Hora</label>
-                            <input type="text" id="edit-time" placeholder="Ej. 7:00 PM (19:00 hrs)" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:border-champagne-500 outline-none text-sm text-stone-800">
+                            <input type="text" id="edit-time" placeholder="Ej. 5:00 PM (17:00 hrs)" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:border-champagne-500 outline-none text-sm text-stone-800">
                         </div>
                         <div>
                             <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Código de Vestimenta</label>
@@ -763,7 +763,7 @@
 
         // Formatear fecha YYYY-MM-DD en español sin desfases de zona horaria
         function formatEventDateParts(dateStr) {
-            const safeStr = (dateStr && /^\d{4}-\d{2}-\d{2}$/.test(dateStr)) ? dateStr : '2026-12-20';
+            const safeStr = (dateStr && /^\d{4}-\d{2}-\d{2}$/.test(dateStr)) ? dateStr : '2026-12-19';
             const [year, month, day] = safeStr.split('-').map(Number);
             const localDate = new Date(year, month - 1, day, 12, 0, 0);
 
@@ -808,9 +808,9 @@
 
             window.eventDetails = {
                 welcomeMsg: savedEvent.welcomeMsg || "Acompáñame a brindar, bailar y celebrar un año más de vida rodeada de las personas que más quiero.",
-                eventDate: savedEvent.eventDate || "2026-12-20",
-                eventTime24: savedEvent.eventTime24 || "19:00",
-                time: savedEvent.time || "7:00 PM (19:00 hrs)",
+                eventDate: savedEvent.eventDate || "2026-12-19",
+                eventTime24: savedEvent.eventTime24 || "17:00",
+                time: savedEvent.time || "5:00 PM (17:00 hrs)",
                 venue: savedEvent.venue || "Salón Jardín Los Laureles",
                 address: savedEvent.address || "Av. de las Palmas #420, Zona Residencial",
                 mapLink: savedEvent.mapLink || "https://maps.google.com/?q=Salón+Jardín+Los+Laureles",
@@ -821,8 +821,8 @@
 
         loadLocalFallbackState();
 
-        // Actualizar el indicador visual discreto de conexión a la nube
-        function updateSyncStatusBadge(status) {
+        // Actualizar indicador visual de nube en la barra superior
+        function updateCloudBadge(status) {
             const dot = document.getElementById('cloud-sync-dot');
             const text = document.getElementById('cloud-sync-text');
             if (!dot || !text) return;
@@ -831,9 +831,9 @@
                 window.isCloudConnected = true;
                 dot.className = "w-1.5 h-1.5 rounded-full bg-emerald-400";
                 text.textContent = "Sincronizado en la nube";
-            } else if (status === 'offline') {
+            } else if (status === 'error') {
                 window.isCloudConnected = false;
-                dot.className = "w-1.5 h-1.5 rounded-full bg-amber-400";
+                dot.className = "w-1.5 h-1.5 rounded-full bg-rose-400";
                 text.textContent = "Modo local";
             } else {
                 dot.className = "w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse";
@@ -841,138 +841,103 @@
             }
         }
 
-        // Inicializar Firebase Realtime Database
-        function initRealtimeDatabase() {
+        // -----------------------------------------------------------------
+        // 2. INICIALIZAR FIREBASE REALTIME DATABASE Y ESCUCHADORES EN VIVO
+        // -----------------------------------------------------------------
+        function initFirebaseRealtimeSync() {
             try {
-                if (typeof firebase !== 'undefined') {
-                    if (!firebase.apps.length) {
-                        firebase.initializeApp(firebaseConfig);
-                    }
-                    window.rtdb = firebase.database();
-
-                    // Monitorear estado real de conexión con los servidores de Firebase
-                    const connectedRef = window.rtdb.ref('.info/connected');
-                    connectedRef.on('value', (snap) => {
-                        if (snap.val() === true) {
-                            updateSyncStatusBadge('connected');
-                        } else {
-                            updateSyncStatusBadge('offline');
-                        }
-                    });
-
-                    // Escuchar en tiempo real la lista de invitados en /invitados
-                    const invitadosRef = window.rtdb.ref('invitados');
-                    invitadosRef.on('value', (snapshot) => {
-                        const data = snapshot.val();
-                        const loaded = [];
-                        if (data && typeof data === 'object') {
-                            Object.keys(data).forEach((key) => {
-                                loaded.push({
-                                    id: key,
-                                    ...data[key]
-                                });
-                            });
-                        }
-                        // Ordenar del más reciente al más antiguo
-                        loaded.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
-                        window.guestsList = loaded;
-                        try {
-                            localStorage.setItem(STORAGE_GUESTS_KEY, JSON.stringify(loaded));
-                        } catch (e) {}
-
-                        window.updateAdminStats();
-                        window.renderGuestsTable();
-                        updateSyncStatusBadge('connected');
-                    }, (error) => {
-                        console.error("Error leyendo /invitados en Firebase:", error);
-                        updateSyncStatusBadge('offline');
-                    });
-
-                    // Escuchar en tiempo real la configuración del evento en /configuracion
-                    const configRef = window.rtdb.ref('configuracion');
-                    configRef.on('value', (snapshot) => {
-                        const cfg = snapshot.val();
-                        if (cfg && typeof cfg === 'object') {
-                            window.eventDetails = {
-                                ...window.eventDetails,
-                                ...cfg
-                            };
-                            try {
-                                localStorage.setItem(STORAGE_EVENT_KEY, JSON.stringify(window.eventDetails));
-                                if (window.eventDetails.adminPassword) {
-                                    localStorage.setItem(STORAGE_PWD_KEY, String(window.eventDetails.adminPassword).trim());
-                                }
-                            } catch (e) {}
-                            window.applyEventDetailsToUI();
-                        }
-                    }, (error) => {
-                        console.error("Error leyendo /configuracion en Firebase:", error);
-                    });
-                } else {
-                    updateSyncStatusBadge('offline');
+                if (typeof firebase === 'undefined') {
+                    console.warn("SDK de Firebase no cargado. Usando respaldo local.");
+                    updateCloudBadge('error');
+                    return;
                 }
+
+                if (!firebase.apps.length) {
+                    firebase.initializeApp(firebaseConfig);
+                }
+
+                window.rtdb = firebase.database();
+
+                // Monitor de estado de conexión en tiempo real
+                window.rtdb.ref('.info/connected').on('value', (snap) => {
+                    if (snap.val() === true) {
+                        updateCloudBadge('connected');
+                    } else {
+                        updateCloudBadge('connecting');
+                    }
+                });
+
+                // Escuchar lista de invitados en tiempo real desde /guests
+                window.rtdb.ref('guests').on('value', (snapshot) => {
+                    const data = snapshot.val();
+                    const parsed = [];
+                    if (data && typeof data === 'object') {
+                        Object.keys(data).forEach((key) => {
+                            parsed.push({
+                                id: key,
+                                ...data[key]
+                            });
+                        });
+                    }
+                    // Ordenar del más reciente al más antiguo
+                    parsed.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+                    window.guestsList = parsed;
+
+                    // Guardar copia local sincronizada
+                    try {
+                        localStorage.setItem(STORAGE_GUESTS_KEY, JSON.stringify(parsed));
+                    } catch (e) {}
+
+                    window.renderGuestsTable();
+                }, (error) => {
+                    console.error("Error leyendo invitados de Firebase:", error);
+                    updateCloudBadge('error');
+                });
+
+                // Escuchar configuración del evento y contraseña desde /settings/event
+                window.rtdb.ref('settings/event').on('value', (snapshot) => {
+                    const cloudEvent = snapshot.val();
+                    if (cloudEvent && typeof cloudEvent === 'object') {
+                        window.eventDetails = {
+                            ...window.eventDetails,
+                            ...cloudEvent
+                        };
+                        try {
+                            localStorage.setItem(STORAGE_EVENT_KEY, JSON.stringify(window.eventDetails));
+                            if (cloudEvent.adminPassword) {
+                                localStorage.setItem(STORAGE_PWD_KEY, cloudEvent.adminPassword);
+                            }
+                        } catch (e) {}
+                        window.applyEventDetailsToUI();
+                    }
+                }, (error) => {
+                    console.error("Error leyendo configuración de Firebase:", error);
+                });
+
             } catch (err) {
                 console.error("Error inicializando Firebase:", err);
-                updateSyncStatusBadge('offline');
+                updateCloudBadge('error');
             }
         }
 
         // -----------------------------------------------------------------
-        // 2. SEGURIDAD Y ACCESO AL PANEL DE MÓNICA
+        // 3. FUNCIONES DE NAVEGACIÓN Y SEGURIDAD DEL PANEL DE MÓNICA
         // -----------------------------------------------------------------
-        window.getCurrentAdminPassword = function() {
-            const pwd = (window.eventDetails && window.eventDetails.adminPassword) || 'monica2712';
-            return String(pwd).trim() || 'monica2712';
-        };
-
-        window.isAdminAuthenticated = function() {
-            try {
-                return sessionStorage.getItem(AUTH_SESSION_KEY) === 'true';
-            } catch (e) {
-                return false;
-            }
-        };
-
-        window.setAdminAuthenticated = function(state) {
-            try {
-                if (state) {
-                    sessionStorage.setItem(AUTH_SESSION_KEY, 'true');
-                } else {
-                    sessionStorage.removeItem(AUTH_SESSION_KEY);
-                }
-            } catch (e) {}
-            window.updateHeaderAdminButton();
-        };
-
-        window.updateHeaderAdminButton = function() {
-            const toggleText = document.getElementById('toggle-text');
-            const toggleIcon = document.getElementById('toggle-icon');
-            if (!toggleText || !toggleIcon) return;
-
-            if (window.isAdminView) {
-                toggleText.textContent = 'Volver a Invitación';
-                toggleIcon.className = 'fa-solid fa-envelope-open-text text-champagne-300';
-            } else {
-                toggleText.textContent = 'Panel de Mónica';
-                toggleIcon.className = window.isAdminAuthenticated()
-                    ? 'fa-solid fa-unlock text-emerald-300'
-                    : 'fa-solid fa-lock text-champagne-300';
-            }
-        };
-
-        window.abrirPanelMonica = function(event) {
-            if (event) {
-                event.preventDefault();
-                event.stopPropagation();
-            }
+        window.abrirPanelMonica = function(e) {
+            if (e) e.preventDefault();
 
             if (window.isAdminView) {
                 window.exitAdminToInvitation();
                 return;
             }
 
-            if (window.isAdminAuthenticated()) {
-                window.openAdminPanel();
+            let isAuthenticated = false;
+            try {
+                isAuthenticated = sessionStorage.getItem(AUTH_SESSION_KEY) === 'true';
+            } catch (err) {}
+
+            if (isAuthenticated) {
+                window.enterAdminPanel();
             } else {
                 window.openAuthModal();
             }
@@ -982,57 +947,20 @@
             const modal = document.getElementById('auth-modal');
             const input = document.getElementById('password-input');
             const errorMsg = document.getElementById('auth-error-msg');
-            const iconPwd = document.getElementById('icon-modal-pwd');
-
-            if (!modal || !input) return;
+            if (!modal) return;
 
             if (errorMsg) errorMsg.classList.add('hidden');
-            input.value = '';
-            input.type = 'password';
-            if (iconPwd) iconPwd.className = 'fa-regular fa-eye';
+            if (input) input.value = '';
 
-            modal.classList.remove('hidden');
             modal.style.display = 'flex';
-            modal.style.zIndex = '9999';
-
             setTimeout(() => {
-                input.focus();
-            }, 40);
+                if (input) input.focus();
+            }, 80);
         };
 
         window.closeAuthModal = function() {
             const modal = document.getElementById('auth-modal');
-            if (modal) {
-                modal.style.display = 'none';
-                modal.classList.add('hidden');
-            }
-        };
-
-        window.verifyAdminPassword = function(e) {
-            if (e) e.preventDefault();
-            const input = document.getElementById('password-input');
-            const errorMsg = document.getElementById('auth-error-msg');
-            const card = document.getElementById('auth-modal-card');
-            
-            const entered = (input.value || '').trim();
-            const expected = window.getCurrentAdminPassword();
-
-            if (entered === expected) {
-                if (errorMsg) errorMsg.classList.add('hidden');
-                window.setAdminAuthenticated(true);
-                window.closeAuthModal();
-                window.openAdminPanel();
-                window.showToast("¡Bienvenida, Mónica! Panel desbloqueado.", "success");
-            } else {
-                if (errorMsg) errorMsg.classList.remove('hidden');
-                if (card) {
-                    card.classList.remove('animate-shake');
-                    void card.offsetWidth;
-                    card.classList.add('animate-shake');
-                }
-                input.focus();
-                input.select();
-            }
+            if (modal) modal.style.display = 'none';
         };
 
         window.toggleInputPassword = function(inputId, iconId) {
@@ -1042,48 +970,85 @@
 
             if (input.type === 'password') {
                 input.type = 'text';
-                icon.className = 'fa-regular fa-eye-slash';
+                icon.classList.replace('fa-eye', 'fa-eye-slash');
             } else {
                 input.type = 'password';
-                icon.className = 'fa-regular fa-eye';
+                icon.classList.replace('fa-eye-slash', 'fa-eye');
             }
         };
 
-        window.openAdminPanel = function() {
+        window.verifyAdminPassword = function(e) {
+            e.preventDefault();
+            const input = document.getElementById('password-input');
+            const errorMsg = document.getElementById('auth-error-msg');
+            const card = document.getElementById('auth-modal-card');
+            if (!input) return;
+
+            const entered = input.value.trim();
+            const expected = (window.eventDetails && window.eventDetails.adminPassword)
+                ? window.eventDetails.adminPassword.trim()
+                : 'monica2712';
+
+            if (entered === expected) {
+                try {
+                    sessionStorage.setItem(AUTH_SESSION_KEY, 'true');
+                } catch (err) {}
+                window.closeAuthModal();
+                window.enterAdminPanel();
+                window.showToast("Bienvenida al panel, Mónica.", "success");
+            } else {
+                if (errorMsg) errorMsg.classList.remove('hidden');
+                if (card) {
+                    card.classList.remove('animate-shake');
+                    void card.offsetWidth;
+                    card.classList.add('animate-shake');
+                }
+                input.select();
+            }
+        };
+
+        window.enterAdminPanel = function() {
             window.isAdminView = true;
-            const invView = document.getElementById('invitation-view');
-            const adminView = document.getElementById('admin-view');
-            if (invView) invView.classList.add('hidden');
-            if (adminView) adminView.classList.remove('hidden');
-            window.updateAdminStats();
+            document.getElementById('invitation-view').classList.add('hidden');
+            document.getElementById('admin-view').classList.remove('hidden');
+
+            const toggleText = document.getElementById('toggle-text');
+            const toggleIcon = document.getElementById('toggle-icon');
+            if (toggleText) toggleText.textContent = 'Ver Invitación';
+            if (toggleIcon) toggleIcon.className = 'fa-solid fa-eye text-champagne-300';
+
             window.renderGuestsTable();
-            window.updateHeaderAdminButton();
             window.scrollTo({ top: 0, behavior: 'smooth' });
         };
 
         window.exitAdminToInvitation = function() {
             window.isAdminView = false;
-            const adminView = document.getElementById('admin-view');
-            const invView = document.getElementById('invitation-view');
-            if (adminView) adminView.classList.add('hidden');
-            if (invView) invView.classList.remove('hidden');
-            window.updateHeaderAdminButton();
+            document.getElementById('admin-view').classList.add('hidden');
+            document.getElementById('invitation-view').classList.remove('hidden');
+
+            const toggleText = document.getElementById('toggle-text');
+            const toggleIcon = document.getElementById('toggle-icon');
+            if (toggleText) toggleText.textContent = 'Panel de Mónica';
+            if (toggleIcon) toggleIcon.className = 'fa-solid fa-lock text-champagne-300';
+
             window.scrollTo({ top: 0, behavior: 'smooth' });
         };
 
         window.lockAdminPanel = function() {
-            window.setAdminAuthenticated(false);
+            try {
+                sessionStorage.removeItem(AUTH_SESSION_KEY);
+            } catch (err) {}
             window.exitAdminToInvitation();
             window.showToast("Panel bloqueado con contraseña.", "info");
         };
 
-        window.switchAdminTab = function(tab) {
+        window.switchAdminTab = function(tabName) {
             const tabGuests = document.getElementById('tab-guests');
             const tabSettings = document.getElementById('tab-settings');
             const contentGuests = document.getElementById('admin-content-guests');
             const contentSettings = document.getElementById('admin-content-settings');
 
-            if (tab === 'guests') {
+            if (tabName === 'guests') {
                 tabGuests.className = "pb-3 px-1 text-sm font-semibold border-b-2 border-champagne-600 text-champagne-800 flex items-center gap-2 transition whitespace-nowrap cursor-pointer";
                 tabSettings.className = "pb-3 px-1 text-sm font-medium border-b-2 border-transparent text-stone-500 hover:text-stone-800 flex items-center gap-2 transition whitespace-nowrap cursor-pointer";
                 contentGuests.classList.remove('hidden');
@@ -1097,7 +1062,147 @@
         };
 
         // -----------------------------------------------------------------
-        // 3. INTERFAZ, ESTADÍSTICAS Y TABLA DE INVITADOS
+        // 4. INTERACCIÓN DE INVITADOS Y REGISTRO EN FIREBASE
+        // -----------------------------------------------------------------
+        window.openRSVPForm = function(status) {
+            document.getElementById('rsvp-initial-buttons').classList.add('hidden');
+            document.getElementById('rsvp-success-pass').classList.add('hidden');
+            const form = document.getElementById('rsvp-form');
+            form.classList.remove('hidden');
+
+            document.getElementById('rsvp-status-input').value = status;
+            const title = document.getElementById('form-title');
+            const badgeIcon = document.getElementById('form-badge-icon');
+            const companionsField = document.getElementById('companions-field');
+
+            if (status === 'yes') {
+                title.textContent = "Confirmar Asistencia";
+                badgeIcon.className = "w-7 h-7 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-sm";
+                badgeIcon.innerHTML = '<i class="fa-solid fa-check"></i>';
+                companionsField.classList.remove('hidden');
+            } else {
+                title.textContent = "Avisar que no podré asistir";
+                badgeIcon.className = "w-7 h-7 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center text-sm";
+                badgeIcon.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+                companionsField.classList.add('hidden');
+                window.selectCompanions(0);
+            }
+
+            setTimeout(() => {
+                document.getElementById('guest-name').focus();
+            }, 60);
+        };
+
+        window.cancelRSVPForm = function() {
+            document.getElementById('rsvp-form').classList.add('hidden');
+            document.getElementById('rsvp-initial-buttons').classList.remove('hidden');
+        };
+
+        window.selectCompanions = function(count) {
+            document.getElementById('guest-companions').value = count;
+            document.querySelectorAll('.comp-btn').forEach((btn) => {
+                const val = Number(btn.getAttribute('data-comp'));
+                if (val === count) {
+                    btn.className = "comp-btn py-2.5 px-2 rounded-xl border-2 border-champagne-500 bg-champagne-50 text-champagne-800 font-semibold text-xs text-center transition cursor-pointer";
+                } else {
+                    btn.className = "comp-btn py-2.5 px-2 rounded-xl border border-stone-200 bg-white text-stone-600 font-medium text-xs text-center hover:border-champagne-300 transition cursor-pointer";
+                }
+            });
+        };
+
+        window.submitRSVP = async function(e) {
+            e.preventDefault();
+            const submitBtn = document.getElementById('btn-submit-rsvp');
+            const name = document.getElementById('guest-name').value.trim();
+            const status = document.getElementById('rsvp-status-input').value;
+            const companions = status === 'yes' ? Number(document.getElementById('guest-companions').value || 0) : 0;
+            const message = document.getElementById('guest-message').value.trim();
+
+            if (!name) {
+                window.showToast("Por favor escribe tu nombre completo.", "error");
+                return;
+            }
+
+            submitBtn.disabled = true;
+            const originalHTML = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> <span>Registrando...</span>';
+
+            const record = {
+                name,
+                status,
+                companions,
+                totalPeople: status === 'yes' ? (1 + companions) : 0,
+                message,
+                createdAt: Date.now()
+            };
+
+            try {
+                let recordId = 'LOC-' + Date.now();
+                if (window.rtdb) {
+                    const newRef = window.rtdb.ref('guests').push();
+                    recordId = newRef.key;
+                    await newRef.set(record);
+                } else {
+                    window.guestsList.unshift({ id: recordId, ...record });
+                    localStorage.setItem(STORAGE_GUESTS_KEY, JSON.stringify(window.guestsList));
+                    window.renderGuestsTable();
+                }
+
+                // Mostrar pase digital de confirmación
+                document.getElementById('rsvp-form').classList.add('hidden');
+                const passEl = document.getElementById('rsvp-success-pass');
+                passEl.classList.remove('hidden');
+
+                const badge = document.getElementById('pass-status-badge');
+                const subtext = document.getElementById('pass-subtext');
+                const dateInfo = formatEventDateParts(window.eventDetails.eventDate);
+
+                document.getElementById('pass-guest-name').textContent = name;
+                document.getElementById('pass-total-people').textContent = status === 'yes' ? (1 + companions) : '0';
+                document.getElementById('pass-code').textContent = `ID: #${String(recordId).slice(-6).toUpperCase()}`;
+
+                if (status === 'yes') {
+                    badge.className = "inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 mb-1.5";
+                    badge.innerHTML = '<i class="fa-solid fa-check-circle"></i> Asistencia Confirmada';
+                    subtext.innerHTML = `¡Gracias por confirmar, <strong>${escapeHTML(name)}</strong>! Tu lugar está reservado para celebrar el cumpleaños de Mónica el <strong>${dateInfo.shortSpanish}</strong> a las <strong>${escapeHTML(window.eventDetails.time)}</strong>.`;
+
+                    if (typeof confetti === 'function') {
+                        confetti({
+                            particleCount: 90,
+                            spread: 70,
+                            origin: { y: 0.65 },
+                            colors: ['#D4AF37', '#E8CCA2', '#FBEFEF', '#FFFFFF']
+                        });
+                    }
+                    window.showToast("¡Asistencia registrada con éxito!", "success");
+                } else {
+                    badge.className = "inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-rose-500/20 text-rose-300 border border-rose-400/30 mb-1.5";
+                    badge.innerHTML = '<i class="fa-regular fa-circle-xmark"></i> Respuesta Registrada';
+                    subtext.innerHTML = `Gracias por avisarnos, <strong>${escapeHTML(name)}</strong>. ¡Te extrañaremos mucho en la celebración de Mónica!`;
+                    window.showToast("Tu respuesta ha sido enviada a Mónica.", "info");
+                }
+
+                // Limpiar formulario para futuros usos
+                document.getElementById('guest-name').value = '';
+                document.getElementById('guest-message').value = '';
+                window.selectCompanions(0);
+
+            } catch (err) {
+                console.error("Error guardando RSVP:", err);
+                window.showToast("Hubo un problema al conectar con la nube. Verifica las reglas de Firebase.", "error");
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalHTML;
+            }
+        };
+
+        window.resetRSVPToRegisterAnother = function() {
+            document.getElementById('rsvp-success-pass').classList.add('hidden');
+            document.getElementById('rsvp-initial-buttons').classList.remove('hidden');
+        };
+
+        // -----------------------------------------------------------------
+        // 5. APLICAR DETALLES DEL EVENTO Y GUARDAR CONFIGURACIÓN
         // -----------------------------------------------------------------
         window.applyEventDetailsToUI = function() {
             const d = window.eventDetails;
@@ -1107,6 +1212,10 @@
             document.getElementById('display-date-main').textContent = dateInfo.mainTitle;
             document.getElementById('display-date-year').textContent = dateInfo.yearNumber;
             document.getElementById('admin-subtitle-date').innerHTML = `Gestión en tiempo real &bull; ${dateInfo.fullSpanish}`;
+            const footerEl = document.getElementById('footer-date-text');
+            if (footerEl) {
+                footerEl.innerHTML = `Invitación Digital &bull; Cumpleaños de Mónica &bull; ${dateInfo.dayNumber} de ${dateInfo.monthName} ${dateInfo.yearNumber}`;
+            }
 
             document.getElementById('display-welcome-msg').textContent = d.welcomeMsg;
             document.getElementById('display-time').textContent = d.time;
@@ -1117,7 +1226,7 @@
 
             document.getElementById('edit-welcome').value = d.welcomeMsg;
             document.getElementById('edit-event-date').value = dateInfo.isoDate;
-            document.getElementById('edit-event-time24').value = d.eventTime24 || "19:00";
+            document.getElementById('edit-event-time24').value = d.eventTime24 || "17:00";
             document.getElementById('edit-time').value = d.time;
             document.getElementById('edit-venue').value = d.venue;
             document.getElementById('edit-address').value = d.address;
@@ -1130,180 +1239,12 @@
             }
         };
 
-        window.updateAdminStats = function() {
-            let totalAttendingPeople = 0;
-            let yesGroups = 0;
-            let declinedCount = 0;
-            let messagesCount = 0;
-
-            window.guestsList.forEach(g => {
-                if (g.status === 'yes') {
-                    yesGroups++;
-                    totalAttendingPeople += (Number(g.totalPeople) || 1);
-                } else {
-                    declinedCount++;
-                }
-                if (g.message && g.message.trim().length > 0) {
-                    messagesCount++;
-                }
-            });
-
-            document.getElementById('stat-total-attending').textContent = totalAttendingPeople;
-            document.getElementById('stat-yes-groups').textContent = yesGroups;
-            document.getElementById('stat-declined').textContent = declinedCount;
-            document.getElementById('stat-messages').textContent = messagesCount;
-        };
-
-        function escapeHTML(str) {
-            return String(str || '').replace(/[&<>'"]/g, tag => ({
-                '&': '&amp;',
-                '<': '&lt;',
-                '>': '&gt;',
-                "'": '&#39;',
-                '"': '&quot;'
-            }[tag]));
-        }
-
-        window.renderGuestsTable = function() {
-            const tbody = document.getElementById('guests-table-body');
-            if (!tbody) return;
-
-            const filterEl = document.getElementById('filter-status');
-            const searchEl = document.getElementById('search-guest');
-            const filter = filterEl ? filterEl.value : 'all';
-            const query = searchEl ? searchEl.value.trim().toLowerCase() : '';
-
-            const filtered = window.guestsList.filter(g => {
-                const matchesStatus = filter === 'all' || g.status === filter;
-                const matchesQuery = !query || 
-                    (g.name && g.name.toLowerCase().includes(query)) || 
-                    (g.message && g.message.toLowerCase().includes(query));
-                return matchesStatus && matchesQuery;
-            });
-
-            if (filtered.length === 0) {
-                tbody.innerHTML = `
-                    <tr>
-                        <td colspan="5" class="py-10 text-center text-stone-400">
-                            <i class="fa-regular fa-folder-open text-2xl mb-2 block text-stone-300"></i>
-                            Aún no hay invitados registrados que coincidan con tu búsqueda.
-                        </td>
-                    </tr>
-                `;
-                return;
-            }
-
-            tbody.innerHTML = filtered.map(guest => {
-                const isYes = guest.status === 'yes';
-                const statusBadge = isYes
-                    ? `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800"><i class="fa-solid fa-check text-[10px]"></i> Asistirá</span>`
-                    : `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-100 text-rose-800"><i class="fa-solid fa-xmark text-[10px]"></i> No asiste</span>`;
-
-                const totalP = Number(guest.totalPeople) || 1;
-                const comp = Number(guest.companions) || 0;
-                const placesText = isYes
-                    ? `<span class="font-bold text-stone-800">${totalP}</span> <span class="text-xs text-stone-400">${comp > 0 ? `(+${comp})` : '(Solo)'}</span>`
-                    : `<span class="text-stone-300">-</span>`;
-
-                const dateStr = guest.createdAt
-                    ? new Date(guest.createdAt).toLocaleDateString('es-MX', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' })
-                    : '';
-
-                const safeName = escapeHTML(guest.name);
-                const safeMsg = guest.message ? escapeHTML(guest.message) : '<span class="text-stone-300 italic text-xs">Sin mensaje</span>';
-
-                return `
-                    <tr class="hover:bg-champagne-50/40 transition">
-                        <td class="py-3.5 px-4">
-                            <p class="font-semibold text-stone-800">${safeName}</p>
-                            <p class="text-[11px] text-stone-400">${dateStr}</p>
-                        </td>
-                        <td class="py-3.5 px-4 whitespace-nowrap">${statusBadge}</td>
-                        <td class="py-3.5 px-4 text-center whitespace-nowrap">${placesText}</td>
-                        <td class="py-3.5 px-4 max-w-xs text-xs text-stone-600 leading-relaxed">${safeMsg}</td>
-                        <td class="py-3.5 px-4 text-right">
-                            <button type="button" onclick="window.promptDeleteGuest('${guest.id}', '${safeName.replace(/'/g, "\\'")}')" title="Eliminar registro" class="p-2 rounded-lg text-stone-400 hover:text-rose-600 hover:bg-rose-50 transition cursor-pointer">
-                                <i class="fa-regular fa-trash-can"></i>
-                            </button>
-                        </td>
-                    </tr>
-                `;
-            }).join('');
-        };
-
-        // -----------------------------------------------------------------
-        // 4. GUARDADO Y ELIMINACIÓN EN FIREBASE REALTIME DATABASE
-        // -----------------------------------------------------------------
-        window.submitRSVP = async function(e) {
-            e.preventDefault();
-            const nameInput = document.getElementById('guest-name').value.trim();
-            const status = document.getElementById('rsvp-status-input').value;
-            const companions = status === 'yes' ? parseInt(document.getElementById('guest-companions').value, 10) : 0;
-            const message = document.getElementById('guest-message').value.trim();
-
-            if (!nameInput) {
-                window.showToast("Por favor escribe tu nombre completo.", "warning");
-                return;
-            }
-
-            const submitBtn = document.getElementById('btn-submit-rsvp');
-            submitBtn.disabled = true;
-            submitBtn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> <span>Registrando...</span>';
-
-            const newRecord = {
-                name: nameInput,
-                status: status,
-                companions: companions,
-                totalPeople: status === 'yes' ? (1 + companions) : 0,
-                message: message,
-                createdAt: Date.now()
-            };
-
-            try {
-                let recordId = 'LOC-' + Math.floor(1000 + Math.random() * 9000);
-
-                if (window.rtdb) {
-                    const pushedRef = await window.rtdb.ref('invitados').push(newRecord);
-                    if (pushedRef && pushedRef.key) {
-                        recordId = pushedRef.key.slice(-6).toUpperCase();
-                    }
-                } else {
-                    window.guestsList.unshift({ id: recordId, ...newRecord });
-                    try { localStorage.setItem(STORAGE_GUESTS_KEY, JSON.stringify(window.guestsList)); } catch (err) {}
-                    window.updateAdminStats();
-                    window.renderGuestsTable();
-                }
-
-                window.showSuccessPass(newRecord, recordId);
-
-                if (status === 'yes') {
-                    const dateInfo = formatEventDateParts(window.eventDetails.eventDate);
-                    window.launchCelebrationConfetti();
-                    window.showToast(`¡Asistencia confirmada! Nos vemos el ${dateInfo.shortSpanish}.`, "success");
-                } else {
-                    window.showToast("Hemos registrado tu respuesta. ¡Gracias por avisar a Mónica!", "info");
-                }
-            } catch (error) {
-                console.error("Error guardando RSVP en Firebase Realtime Database:", error);
-                // Fallback local si fallara la red o permisos
-                const fallbackId = 'LOC-' + Math.floor(1000 + Math.random() * 9000);
-                window.guestsList.unshift({ id: fallbackId, ...newRecord });
-                try { localStorage.setItem(STORAGE_GUESTS_KEY, JSON.stringify(window.guestsList)); } catch (err) {}
-                window.updateAdminStats();
-                window.renderGuestsTable();
-                window.showSuccessPass(newRecord, fallbackId);
-                window.showToast("Guardado en el dispositivo. Verifica las reglas de Firebase.", "warning");
-            } finally {
-                submitBtn.disabled = false;
-                submitBtn.innerHTML = '<span>Registrar mi respuesta</span> <i class="fa-solid fa-paper-plane text-xs"></i>';
-            }
-        };
-
         window.saveEventSettings = async function(e) {
             e.preventDefault();
+            const btn = document.getElementById('btn-save-settings');
             const newPwd = document.getElementById('edit-admin-password').value.trim();
-            const pickedDate = document.getElementById('edit-event-date').value || window.eventDetails.eventDate || "2026-12-20";
-            const pickedTime24 = document.getElementById('edit-event-time24').value || window.eventDetails.eventTime24 || "19:00";
+            const pickedDate = document.getElementById('edit-event-date').value || window.eventDetails.eventDate || "2026-12-19";
+            const pickedTime24 = document.getElementById('edit-event-time24').value || window.eventDetails.eventTime24 || "17:00";
 
             const updated = {
                 welcomeMsg: document.getElementById('edit-welcome').value.trim() || window.eventDetails.welcomeMsg,
@@ -1317,218 +1258,162 @@
                 adminPassword: newPwd || window.eventDetails.adminPassword || "monica2712"
             };
 
-            const btn = document.getElementById('btn-save-settings');
             btn.disabled = true;
-            btn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> <span>Guardando...</span>';
+            const origHTML = btn.innerHTML;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> <span>Guardando...</span>';
 
             try {
                 window.eventDetails = updated;
-                try {
-                    localStorage.setItem(STORAGE_EVENT_KEY, JSON.stringify(updated));
-                    localStorage.setItem(STORAGE_PWD_KEY, updated.adminPassword);
-                } catch (err) {}
+                localStorage.setItem(STORAGE_EVENT_KEY, JSON.stringify(updated));
+                localStorage.setItem(STORAGE_PWD_KEY, updated.adminPassword);
 
                 if (window.rtdb) {
-                    await window.rtdb.ref('configuracion').set(updated);
+                    await window.rtdb.ref('settings/event').set(updated);
                 }
 
                 window.applyEventDetailsToUI();
-                window.showToast("¡Detalles del evento y contraseña guardados en la nube!", "success");
-            } catch (error) {
-                console.error("Error guardando configuración en Firebase:", error);
-                window.showToast("Guardado localmente. Revisa conexión con Firebase.", "warning");
+                window.showToast("Detalles del evento actualizados para todos.", "success");
+            } catch (err) {
+                console.error("Error guardando ajustes:", err);
+                window.showToast("Error al guardar en la nube. Revisa los permisos de Firebase.", "error");
             } finally {
                 btn.disabled = false;
-                btn.innerHTML = '<i class="fa-solid fa-floppy-disk"></i> <span>Guardar Cambios</span>';
+                btn.innerHTML = origHTML;
             }
+        };
+
+        // -----------------------------------------------------------------
+        // 6. TABLA DE INVITADOS, ESTADÍSTICAS, ELIMINACIÓN Y EXPORTACIÓN
+        // -----------------------------------------------------------------
+        function escapeHTML(str) {
+            return String(str || '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        window.renderGuestsTable = function() {
+            const list = window.guestsList || [];
+
+            // Calcular KPIs globales
+            let totalAttending = 0;
+            let yesGroups = 0;
+            let declined = 0;
+            let messagesCount = 0;
+
+            list.forEach((g) => {
+                if (g.status === 'yes') {
+                    yesGroups++;
+                    totalAttending += (1 + Number(g.companions || 0));
+                } else {
+                    declined++;
+                }
+                if (g.message && g.message.trim().length > 0) {
+                    messagesCount++;
+                }
+            });
+
+            document.getElementById('stat-total-attending').textContent = totalAttending;
+            document.getElementById('stat-yes-groups').textContent = yesGroups;
+            document.getElementById('stat-declined').textContent = declined;
+            document.getElementById('stat-messages').textContent = messagesCount;
+
+            // Filtrar para la tabla
+            const searchQuery = (document.getElementById('search-guest')?.value || '').toLowerCase().trim();
+            const statusFilter = document.getElementById('filter-status')?.value || 'all';
+
+            const filtered = list.filter((g) => {
+                const matchesName = (g.name || '').toLowerCase().includes(searchQuery) ||
+                                    (g.message || '').toLowerCase().includes(searchQuery);
+                const matchesStatus = statusFilter === 'all' || g.status === statusFilter;
+                return matchesName && matchesStatus;
+            });
+
+            const tbody = document.getElementById('guests-table-body');
+            if (!tbody) return;
+
+            if (filtered.length === 0) {
+                tbody.innerHTML = `
+                    <tr>
+                        <td colspan="5" class="py-10 text-center text-stone-400 text-sm">
+                            ${list.length === 0 ? 'Aún no hay invitados registrados.' : 'No se encontraron coincidencias con ese filtro.'}
+                        </td>
+                    </tr>
+                `;
+                return;
+            }
+
+            tbody.innerHTML = filtered.map((g) => {
+                const isYes = g.status === 'yes';
+                const totalSpots = isYes ? (1 + Number(g.companions || 0)) : 0;
+                const compText = isYes
+                    ? (Number(g.companions || 0) > 0 ? `${totalSpots} (${g.name.split(' ')[0]} + ${g.companions})` : '1 (Solo)')
+                    : '—';
+
+                const badge = isYes
+                    ? `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800"><i class="fa-solid fa-check text-[10px]"></i> Asiste</span>`
+                    : `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-100 text-rose-800"><i class="fa-solid fa-xmark text-[10px]"></i> No asiste</span>`;
+
+                const safeName = escapeHTML(g.name);
+                const safeMsg = g.message && g.message.trim()
+                    ? `<span class="text-stone-700 italic">"${escapeHTML(g.message)}"</span>`
+                    : `<span class="text-stone-400 text-xs">Sin mensaje</span>`;
+
+                return `
+                    <tr class="hover:bg-stone-50/80 transition">
+                        <td class="py-3.5 px-4 font-semibold text-stone-800">${safeName}</td>
+                        <td class="py-3.5 px-4">${badge}</td>
+                        <td class="py-3.5 px-4 text-center font-medium text-stone-700">${compText}</td>
+                        <td class="py-3.5 px-4 max-w-xs break-words">${safeMsg}</td>
+                        <td class="py-3.5 px-4 text-right">
+                            <button type="button" onclick="window.promptDeleteGuest('${escapeHTML(g.id)}', '${safeName.replace(/'/g, "\\'")}')" class="p-2 rounded-lg text-stone-400 hover:text-rose-600 hover:bg-rose-50 transition cursor-pointer" title="Eliminar registro">
+                                <i class="fa-solid fa-trash-can"></i>
+                            </button>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
         };
 
         window.promptDeleteGuest = function(id, name) {
             window.pendingDeleteId = id;
             document.getElementById('delete-guest-name').textContent = name;
             const modal = document.getElementById('delete-modal');
-            modal.classList.remove('hidden');
             modal.style.display = 'flex';
         };
 
         window.closeDeleteModal = function() {
             window.pendingDeleteId = null;
-            const modal = document.getElementById('delete-modal');
-            modal.style.display = 'none';
-            modal.classList.add('hidden');
+            document.getElementById('delete-modal').style.display = 'none';
         };
 
-        // -----------------------------------------------------------------
-        // 5. UTILIDADES (EXPORTAR CSV, WHATSAPP, CALENDARIO, CONFETI)
-        // -----------------------------------------------------------------
-        window.exportCSV = function() {
-            if (window.guestsList.length === 0) {
-                window.showToast("No hay invitados registrados para exportar.", "warning");
-                return;
-            }
-            const headers = ["Nombre", "Estado", "Acompanantes", "Total Personas", "Mensaje", "Fecha Registro"];
-            const rows = window.guestsList.map(g => [
-                `"${(g.name || '').replace(/"/g, '""')}"`,
-                g.status === 'yes' ? "Asistira" : "No asiste",
-                g.companions || 0,
-                g.totalPeople || 0,
-                `"${(g.message || '').replace(/"/g, '""')}"`,
-                g.createdAt ? `"${new Date(g.createdAt).toLocaleString('es-MX')}"` : ""
-            ]);
+        document.getElementById('confirm-delete-btn').addEventListener('click', async () => {
+            const id = window.pendingDeleteId;
+            if (!id) return;
 
-            const csvContent = "data:text/csv;charset=utf-8,\uFEFF" + [headers.join(","), ...rows.map(e => e.join(","))].join("\n");
-            const encodedUri = encodeURI(csvContent);
-            const link = document.createElement("a");
-            link.setAttribute("href", encodedUri);
-            link.setAttribute("download", "Invitados_Cumpleanos_Monica_20Dic2026.csv");
-            document.body.appendChild(link);
-            link.click();
-            document.body.removeChild(link);
-            window.showToast("Archivo CSV descargado para Excel.", "success");
-        };
-
-        window.copyListForWhatsApp = function() {
-            if (window.guestsList.length === 0) {
-                window.showToast("Aún no hay invitados en la lista.", "warning");
-                return;
-            }
-            const confirmed = window.guestsList.filter(g => g.status === 'yes');
-            const totalPeople = confirmed.reduce((acc, cur) => acc + (Number(cur.totalPeople) || 1), 0);
-            const dateInfo = formatEventDateParts(window.eventDetails.eventDate);
-
-            let text = `🎂 *LISTA DE INVITADOS - CUMPLEAÑOS DE MÓNICA (${dateInfo.dayNumber} ${dateInfo.monthName.toUpperCase()})* 🥂\n`;
-            text += `✅ *Total confirmados:* ${totalPeople} personas (${confirmed.length} registros)\n\n`;
-
-            confirmed.forEach((g, idx) => {
-                const extra = g.companions > 0 ? ` (+${g.companions} acomp.)` : '';
-                text += `${idx + 1}. ${g.name}${extra}\n`;
-            });
-
-            window.copyToClipboardFallback(text, "¡Lista copiada! Pégala en tu chat de WhatsApp.");
-        };
-
-        window.openRSVPForm = function(type) {
-            document.getElementById('rsvp-initial-buttons').classList.add('hidden');
-            const form = document.getElementById('rsvp-form');
-            form.classList.remove('hidden');
-
-            document.getElementById('rsvp-status-input').value = type;
-            const companionsField = document.getElementById('companions-field');
-            const formTitle = document.getElementById('form-title');
-            const badgeIcon = document.getElementById('form-badge-icon');
-
-            if (type === 'yes') {
-                companionsField.classList.remove('hidden');
-                formTitle.textContent = "¡Qué alegría! Confirma tus datos";
-                badgeIcon.className = "w-7 h-7 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-sm";
-                badgeIcon.innerHTML = '<i class="fa-solid fa-check"></i>';
-            } else {
-                companionsField.classList.add('hidden');
-                formTitle.textContent = "Registrar que no podré asistir";
-                badgeIcon.className = "w-7 h-7 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center text-sm";
-                badgeIcon.innerHTML = '<i class="fa-solid fa-xmark"></i>';
-            }
-
-            document.getElementById('guest-name').focus();
-        };
-
-        window.cancelRSVPForm = function() {
-            document.getElementById('rsvp-form').classList.add('hidden');
-            document.getElementById('rsvp-initial-buttons').classList.remove('hidden');
-        };
-
-        window.selectCompanions = function(num) {
-            document.getElementById('guest-companions').value = num;
-            document.querySelectorAll('.comp-btn').forEach(btn => {
-                const val = parseInt(btn.getAttribute('data-comp'), 10);
-                if (val === num) {
-                    btn.className = "comp-btn py-2.5 px-2 rounded-xl border-2 border-champagne-500 bg-champagne-50 text-champagne-800 font-semibold text-xs text-center transition cursor-pointer";
+            try {
+                if (window.rtdb) {
+                    await window.rtdb.ref(`guests/${id}`).remove();
                 } else {
-                    btn.className = "comp-btn py-2.5 px-2 rounded-xl border border-stone-200 bg-white text-stone-600 font-medium text-xs text-center hover:border-champagne-300 transition cursor-pointer";
+                    window.guestsList = window.guestsList.filter(g => g.id !== id);
+                    localStorage.setItem(STORAGE_GUESTS_KEY, JSON.stringify(window.guestsList));
+                    window.renderGuestsTable();
                 }
-            });
-        };
-
-        window.showSuccessPass = function(record, recordId) {
-            document.getElementById('rsvp-form').classList.add('hidden');
-            const passEl = document.getElementById('rsvp-success-pass');
-            passEl.classList.remove('hidden');
-
-            document.getElementById('pass-guest-name').textContent = record.name;
-            document.getElementById('pass-code').textContent = `PASE: #${recordId}`;
-
-            const badge = document.getElementById('pass-status-badge');
-            const totalBox = document.getElementById('pass-total-people');
-            const subtext = document.getElementById('pass-subtext');
-            const dateInfo = formatEventDateParts(window.eventDetails.eventDate);
-
-            if (record.status === 'yes') {
-                badge.className = "inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 mb-1.5";
-                badge.innerHTML = '<i class="fa-solid fa-check-circle"></i> Asistencia Confirmada';
-                totalBox.textContent = record.totalPeople;
-                subtext.innerHTML = `¡Gracias por confirmar, <strong>${escapeHTML(record.name)}</strong>! Hemos reservado <strong>${record.totalPeople} ${record.totalPeople === 1 ? 'lugar' : 'lugares'}</strong> para celebrar con Mónica el <strong>${dateInfo.shortSpanish}</strong>.`;
-            } else {
-                badge.className = "inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-rose-500/20 text-rose-300 border border-rose-400/30 mb-1.5";
-                badge.innerHTML = '<i class="fa-solid fa-heart"></i> Respuesta Registrada';
-                totalBox.textContent = '0';
-                subtext.innerHTML = `Lamentamos que no puedas acompañarnos esta vez, <strong>${escapeHTML(record.name)}</strong>. ¡Le haremos llegar tus buenos deseos a Mónica!`;
+                window.showToast("Registro eliminado correctamente.", "info");
+            } catch (err) {
+                console.error("Error eliminando invitado:", err);
+                window.showToast("No se pudo eliminar el registro.", "error");
+            } finally {
+                window.closeDeleteModal();
             }
-        };
+        });
 
-        window.resetRSVPToRegisterAnother = function() {
-            document.getElementById('rsvp-success-pass').classList.add('hidden');
-            document.getElementById('guest-name').value = '';
-            document.getElementById('guest-message').value = '';
-            window.selectCompanions(0);
-            document.getElementById('rsvp-initial-buttons').classList.remove('hidden');
-        };
-
-        window.downloadICS = function() {
-            const venue = document.getElementById('display-venue').textContent;
-            const address = document.getElementById('display-address').textContent;
-            const dateInfo = formatEventDateParts(window.eventDetails.eventDate);
-            const [year, month, day] = dateInfo.isoDate.split('-').map(Number);
-            const [hour, minute] = (window.eventDetails.eventTime24 || '19:00').split(':').map(Number);
-
-            const startDt = new Date(year, month - 1, day, hour || 19, minute || 0, 0);
-            const endDt = new Date(startDt.getTime() + 6 * 60 * 60 * 1000);
-
-            const fmtICS = (dt) => {
-                const pad = (n) => String(n).padStart(2, '0');
-                return `${dt.getFullYear()}${pad(dt.getMonth() + 1)}${pad(dt.getDate())}T${pad(dt.getHours())}${pad(dt.getMinutes())}00`;
-            };
-
-            const icsContent = [
-                'BEGIN:VCALENDAR',
-                'VERSION:2.0',
-                'PRODID:-//Cumpleanos Monica//Invitacion Digital//ES',
-                'BEGIN:VEVENT',
-                `DTSTART:${fmtICS(startDt)}`,
-                `DTEND:${fmtICS(endDt)}`,
-                'SUMMARY:Cumpleaños de Mónica 🎂🥂',
-                `LOCATION:${venue} - ${address}`,
-                `DESCRIPTION:¡Celebración de cumpleaños de Mónica! Código de vestimenta: ${window.eventDetails.dresscode}.`,
-                'END:VEVENT',
-                'END:VCALENDAR'
-            ].join('\r\n');
-
-            const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
-            const url = URL.createObjectURL(blob);
-            const link = document.createElement('a');
-            link.href = url;
-            link.setAttribute('download', `Cumpleanos_Monica_${dateInfo.isoDate}.ics`);
-            document.body.appendChild(link);
-            link.click();
-            document.body.removeChild(link);
-            window.showToast("Evento descargado para tu calendario.", "success");
-        };
-
-        window.copyInviteLink = function() {
-            const url = window.location.href;
-            window.copyToClipboardFallback(url, "¡Enlace copiado! Listo para enviar por WhatsApp.");
-        };
-
-        window.copyToClipboardFallback = function(text, successMsg) {
+        // -----------------------------------------------------------------
+        // 7. UTILIDADES: COMPARTIR LINK, WHATSAPP, CSV Y CALENDARIO .ICS
+        // -----------------------------------------------------------------
+        function copyToClipboardFallback(text) {
             const textarea = document.createElement('textarea');
             textarea.value = text;
             textarea.style.position = 'fixed';
@@ -1537,39 +1422,124 @@
             textarea.select();
             try {
                 document.execCommand('copy');
-                window.showToast(successMsg, "success");
-            } catch (err) {
-                window.showToast("No se pudo copiar automáticamente.", "warning");
-            }
+            } catch (e) {}
             document.body.removeChild(textarea);
+        }
+
+        window.copyInviteLink = function() {
+            const url = window.location.href;
+            copyToClipboardFallback(url);
+            window.showToast("¡Enlace de invitación copiado! Listo para enviar por WhatsApp.", "success");
         };
 
-        window.launchCelebrationConfetti = function() {
-            if (typeof confetti === 'function') {
-                confetti({
-                    particleCount: 90,
-                    spread: 75,
-                    origin: { y: 0.65 },
-                    colors: ['#D4AF37', '#E8CCA2', '#E29898', '#FFFFFF']
-                });
+        window.copyListForWhatsApp = function() {
+            const confirmed = (window.guestsList || []).filter(g => g.status === 'yes');
+            const dateInfo = formatEventDateParts(window.eventDetails.eventDate);
+
+            if (confirmed.length === 0) {
+                window.showToast("Aún no hay invitados confirmados para copiar.", "info");
+                return;
             }
+
+            let totalPeople = 0;
+            const lines = confirmed.map((g, idx) => {
+                const spots = 1 + Number(g.companions || 0);
+                totalPeople += spots;
+                const extra = g.companions > 0 ? ` (+${g.companions} acomp.)` : '';
+                return `${idx + 1}. ${g.name}${extra}`;
+            });
+
+            const summary = `👑 *Lista Confirmada - Cumpleaños de Mónica*\n📅 ${dateInfo.fullSpanish} | ${window.eventDetails.time}\n👥 *Total de personas:* ${totalPeople}\n\n${lines.join('\n')}`;
+            copyToClipboardFallback(summary);
+            window.showToast("Lista formateada copiada al portapapeles para WhatsApp.", "success");
         };
 
-        let toastTimeout;
-        window.showToast = function(message, type = 'info') {
+        window.exportCSV = function() {
+            const list = window.guestsList || [];
+            if (list.length === 0) {
+                window.showToast("No hay registros para exportar.", "info");
+                return;
+            }
+
+            const headers = ["Nombre Completo", "Asistencia", "Acompanantes", "Total Lugares", "Mensaje para Monica"];
+            const rows = list.map((g) => {
+                const isYes = g.status === 'yes';
+                return [
+                    `"${(g.name || '').replace(/"/g, '""')}"`,
+                    isYes ? "Si asiste" : "No asiste",
+                    isYes ? (g.companions || 0) : 0,
+                    isYes ? (1 + Number(g.companions || 0)) : 0,
+                    `"${(g.message || '').replace(/"/g, '""')}"`
+                ];
+            });
+
+            const csvContent = "data:text/csv;charset=utf-8,\uFEFF" + [headers.join(","), ...rows.map(e => e.join(","))].join("\n");
+            const encodedUri = encodeURI(csvContent);
+            const link = document.createElement("a");
+            link.setAttribute("href", encodedUri);
+            link.setAttribute("download", "Invitados_Cumpleanos_Monica_19Dic2026.csv");
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            window.showToast("Archivo CSV descargado para Excel.", "success");
+        };
+
+        window.downloadICS = function() {
+            const venue = document.getElementById('display-venue').textContent;
+            const address = document.getElementById('display-address').textContent;
+            const dateInfo = formatEventDateParts(window.eventDetails.eventDate);
+            const [year, month, day] = dateInfo.isoDate.split('-').map(Number);
+            const [hour, minute] = (window.eventDetails.eventTime24 || '17:00').split(':').map(Number);
+
+            const startDt = new Date(year, month - 1, day, Number.isFinite(hour) ? hour : 17, Number.isFinite(minute) ? minute : 0, 0);
+            const endDt = new Date(startDt.getTime() + 6 * 60 * 60 * 1000);
+
+            const pad = (n) => String(n).padStart(2, '0');
+            const toICSDate = (dt) => `${dt.getFullYear()}${pad(dt.getMonth() + 1)}${pad(dt.getDate())}T${pad(dt.getHours())}${pad(dt.getMinutes())}00`;
+
+            const icsContent = [
+                "BEGIN:VCALENDAR",
+                "VERSION:2.0",
+                "PRODID:-//Invitacion Digital//Cumpleanos de Monica//ES",
+                "BEGIN:VEVENT",
+                `DTSTART:${toICSDate(startDt)}`,
+                `DTEND:${toICSDate(endDt)}`,
+                "SUMMARY:Cumpleaños de Mónica 👑",
+                `LOCATION:${venue} - ${address}`,
+                `DESCRIPTION:${window.eventDetails.welcomeMsg}`,
+                "END:VEVENT",
+                "END:VCALENDAR"
+            ].join("\r\n");
+
+            const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Cumpleanos_Monica.ics';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            window.showToast("Evento descargado para tu calendario.", "success");
+        };
+
+        // -----------------------------------------------------------------
+        // 8. TOAST, PARTÍCULAS Y CUENTA REGRESIVA EN VIVO
+        // -----------------------------------------------------------------
+        let toastTimer = null;
+        window.showToast = function(msg, type = 'info') {
             const toast = document.getElementById('toast-notification');
             const msgEl = document.getElementById('toast-message');
             const iconEl = document.getElementById('toast-icon');
-            if (!toast || !msgEl || !iconEl) return;
+            if (!toast || !msgEl) return;
 
-            msgEl.textContent = message;
-
+            msgEl.textContent = msg;
             if (type === 'success') {
-                iconEl.className = "w-8 h-8 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400 shrink-0";
+                iconEl.className = "w-8 h-8 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-300 shrink-0";
                 iconEl.innerHTML = '<i class="fa-solid fa-check"></i>';
-            } else if (type === 'warning' || type === 'error') {
-                iconEl.className = "w-8 h-8 rounded-full bg-rose-500/20 flex items-center justify-center text-rose-400 shrink-0";
-                iconEl.innerHTML = '<i class="fa-solid fa-exclamation"></i>';
+            } else if (type === 'error') {
+                iconEl.className = "w-8 h-8 rounded-full bg-rose-500/20 flex items-center justify-center text-rose-300 shrink-0";
+                iconEl.innerHTML = '<i class="fa-solid fa-circle-exclamation"></i>';
             } else {
                 iconEl.className = "w-8 h-8 rounded-full bg-champagne-500/20 flex items-center justify-center text-champagne-300 shrink-0";
                 iconEl.innerHTML = '<i class="fa-solid fa-sparkles"></i>';
@@ -1578,27 +1548,27 @@
             toast.classList.remove('-translate-y-28', 'opacity-0');
             toast.classList.add('translate-y-0', 'opacity-100');
 
-            clearTimeout(toastTimeout);
-            toastTimeout = setTimeout(() => {
-                toast.classList.remove('translate-y-0', 'opacity-100');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
                 toast.classList.add('-translate-y-28', 'opacity-0');
-            }, 3500);
+                toast.classList.remove('translate-y-0', 'opacity-100');
+            }, 3400);
         };
 
-        function createBackgroundSparkles() {
+        function createSparkles() {
             const container = document.getElementById('sparkles-container');
             if (!container) return;
-            for (let i = 0; i < 26; i++) {
+            for (let i = 0; i < 24; i++) {
                 const el = document.createElement('div');
                 el.className = 'sparkle';
-                const size = Math.random() * 6 + 3;
+                const size = Math.random() * 5 + 2;
                 el.style.width = `${size}px`;
                 el.style.height = `${size}px`;
                 el.style.left = `${Math.random() * 100}vw`;
                 el.style.top = `${Math.random() * 100}vh`;
                 el.style.setProperty('--duration', `${Math.random() * 4 + 3}s`);
                 el.style.setProperty('--max-opacity', `${Math.random() * 0.5 + 0.25}`);
-                el.style.animationDelay = `${Math.random() * 5}s`;
+                el.style.animationDelay = `${Math.random() * 4}s`;
                 container.appendChild(el);
             }
         }
@@ -1607,17 +1577,23 @@
             window.updateCountdownTick = function() {
                 const dateInfo = formatEventDateParts(window.eventDetails && window.eventDetails.eventDate);
                 const [year, month, day] = dateInfo.isoDate.split('-').map(Number);
-                const [hour, minute] = ((window.eventDetails && window.eventDetails.eventTime24) || '19:00').split(':').map(Number);
+                const [hour, minute] = ((window.eventDetails && window.eventDetails.eventTime24) || '17:00').split(':').map(Number);
 
-                const targetDate = new Date(year, month - 1, day, hour || 19, minute || 0, 0).getTime();
+                const targetDate = new Date(year, month - 1, day, Number.isFinite(hour) ? hour : 17, Number.isFinite(minute) ? minute : 0, 0).getTime();
                 const now = new Date().getTime();
                 const distance = targetDate - now;
 
+                const dEl = document.getElementById('cd-days');
+                const hEl = document.getElementById('cd-hours');
+                const mEl = document.getElementById('cd-mins');
+                const sEl = document.getElementById('cd-secs');
+                if (!dEl || !hEl || !mEl || !sEl) return;
+
                 if (distance <= 0) {
-                    document.getElementById('cd-days').textContent = '00';
-                    document.getElementById('cd-hours').textContent = '00';
-                    document.getElementById('cd-mins').textContent = '00';
-                    document.getElementById('cd-secs').textContent = '00';
+                    dEl.textContent = "00";
+                    hEl.textContent = "00";
+                    mEl.textContent = "00";
+                    sEl.textContent = "00";
                     return;
                 }
 
@@ -1626,57 +1602,22 @@
                 const mins = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
                 const secs = Math.floor((distance % (1000 * 60)) / 1000);
 
-                document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
-                document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
-                document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
-                document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+                dEl.textContent = String(days).padStart(2, '0');
+                hEl.textContent = String(hours).padStart(2, '0');
+                mEl.textContent = String(mins).padStart(2, '0');
+                sEl.textContent = String(secs).padStart(2, '0');
             };
 
             window.updateCountdownTick();
             setInterval(window.updateCountdownTick, 1000);
         }
 
-        // Inicialización al cargar la página
-        document.addEventListener('DOMContentLoaded', () => {
-            createBackgroundSparkles();
-            startCountdown();
+        // Inicialización general al cargar el documento
+        window.addEventListener('DOMContentLoaded', () => {
+            createSparkles();
             window.applyEventDetailsToUI();
-            window.updateAdminStats();
-            window.renderGuestsTable();
-            window.updateHeaderAdminButton();
-            initRealtimeDatabase();
-
-            const confirmDeleteBtn = document.getElementById('confirm-delete-btn');
-            if (confirmDeleteBtn) {
-                confirmDeleteBtn.addEventListener('click', async () => {
-                    if (!window.pendingDeleteId) return;
-                    const idToDelete = window.pendingDeleteId;
-                    window.closeDeleteModal();
-
-                    try {
-                        if (window.rtdb && !String(idToDelete).startsWith('LOC-')) {
-                            await window.rtdb.ref(`invitados/${idToDelete}`).remove();
-                        } else {
-                            window.guestsList = window.guestsList.filter(g => g.id !== idToDelete);
-                            try { localStorage.setItem(STORAGE_GUESTS_KEY, JSON.stringify(window.guestsList)); } catch (err) {}
-                            window.updateAdminStats();
-                            window.renderGuestsTable();
-                        }
-                        window.showToast("Registro eliminado de la lista.", "info");
-                    } catch (error) {
-                        console.error("Error eliminando registro en Firebase:", error);
-                        window.showToast("No se pudo eliminar el registro.", "error");
-                    }
-                });
-            }
-
-            // Cerrar modales con tecla Escape
-            document.addEventListener('keydown', (e) => {
-                if (e.key === 'Escape') {
-                    window.closeAuthModal();
-                    window.closeDeleteModal();
-                }
-            });
+            startCountdown();
+            initFirebaseRealtimeSync();
         });
     </script>
 </body>

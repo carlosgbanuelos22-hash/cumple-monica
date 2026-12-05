@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cumpleaños de Mónica | Domingo 19 de Diciembre 2026</title>
+    <title>Cumpleaños de Mónica | Domingo 20 de Diciembre 2026</title>
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -231,10 +231,10 @@
                 <!-- Bloque Destacado de Fecha y Cuenta Regresiva -->
                 <div class="bg-white/85 rounded-2xl border border-champagne-200/90 p-4 sm:p-5 text-center shadow-sm mb-6">
                     <p class="text-xs font-semibold uppercase tracking-widest text-champagne-600 mb-1">Reserva la fecha</p>
-                    <p class="font-serif text-2xl sm:text-3xl font-bold text-stone-800">
-                        Domingo, 19 de Diciembre
+                    <p id="display-date-main" class="font-serif text-2xl sm:text-3xl font-bold text-stone-800">
+                        Domingo, 20 de Diciembre
                     </p>
-                    <p class="text-sm font-medium text-stone-500 mt-0.5">2026</p>
+                    <p id="display-date-year" class="text-sm font-medium text-stone-500 mt-0.5">2026</p>
 
                     <!-- Mini Contador Regresivo -->
                     <div id="countdown-grid" class="grid grid-cols-4 gap-2 mt-4 pt-3 border-t border-champagne-100">
@@ -415,7 +415,7 @@
                             </div>
 
                             <p id="pass-subtext" class="text-xs sm:text-sm text-champagne-200/90 leading-relaxed mb-4">
-                                ¡Gracias por confirmar! Tu lugar está reservado para celebrar el cumpleaños de Mónica el <strong>19 de diciembre</strong>.
+                                ¡Gracias por confirmar! Tu lugar está reservado para celebrar el cumpleaños de Mónica el <strong>20 de diciembre</strong>.
                             </p>
 
                             <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-white/10 text-xs">
@@ -433,7 +433,7 @@
 
         <!-- Pie de página discreto -->
         <p class="text-center text-champagne-200/40 text-xs mt-6">
-            Invitación Digital &bull; Cumpleaños de Mónica &bull; 19 de Diciembre 2026
+            Invitación Digital &bull; Cumpleaños de Mónica &bull; 20 de Diciembre 2026
         </p>
     </main>
 
@@ -452,7 +452,7 @@
                         <span>Panel de Anfitriona</span>
                     </div>
                     <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white">Invitados de Mónica</h2>
-                    <p class="text-xs text-champagne-200/75 mt-1">Gestión en tiempo real &bull; Domingo 19 de Diciembre 2026</p>
+                    <p id="admin-subtitle-date" class="text-xs text-champagne-200/75 mt-1">Gestión en tiempo real &bull; Domingo 20 de Diciembre 2026</p>
                 </div>
 
                 <div class="flex flex-wrap items-center gap-2 self-start sm:self-center">
@@ -591,7 +591,18 @@
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div>
-                            <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Hora del Evento</label>
+                            <label for="edit-event-date" class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Fecha del Evento</label>
+                            <input type="date" id="edit-event-date" value="2026-12-20" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:border-champagne-500 outline-none text-sm text-stone-800 bg-white">
+                        </div>
+                        <div>
+                            <label for="edit-event-time24" class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Hora Exacta (para contador y calendario)</label>
+                            <input type="time" id="edit-event-time24" value="19:00" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:border-champagne-500 outline-none text-sm text-stone-800 bg-white">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Texto Visible de la Hora</label>
                             <input type="text" id="edit-time" placeholder="Ej. 7:00 PM (19:00 hrs)" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:border-champagne-500 outline-none text-sm text-stone-800">
                         </div>
                         <div>
@@ -750,6 +761,30 @@
         window.rtdb = null;
         window.isCloudConnected = false;
 
+        // Formatear fecha YYYY-MM-DD en español sin desfases de zona horaria
+        function formatEventDateParts(dateStr) {
+            const safeStr = (dateStr && /^\d{4}-\d{2}-\d{2}$/.test(dateStr)) ? dateStr : '2026-12-20';
+            const [year, month, day] = safeStr.split('-').map(Number);
+            const localDate = new Date(year, month - 1, day, 12, 0, 0);
+
+            const diasSemana = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
+            const meses = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'];
+
+            const dayName = diasSemana[localDate.getDay()];
+            const monthName = meses[month - 1];
+
+            return {
+                isoDate: safeStr,
+                dayName,
+                dayNumber: day,
+                monthName,
+                yearNumber: year,
+                mainTitle: `${dayName}, ${day} de ${monthName}`,
+                shortSpanish: `${day} de ${monthName.toLowerCase()}`,
+                fullSpanish: `${dayName} ${day} de ${monthName} ${year}`
+            };
+        }
+
         // Cargar respaldo local inmediato mientras Firebase conecta
         function loadLocalFallbackState() {
             try {
@@ -773,6 +808,8 @@
 
             window.eventDetails = {
                 welcomeMsg: savedEvent.welcomeMsg || "Acompáñame a brindar, bailar y celebrar un año más de vida rodeada de las personas que más quiero.",
+                eventDate: savedEvent.eventDate || "2026-12-20",
+                eventTime24: savedEvent.eventTime24 || "19:00",
                 time: savedEvent.time || "7:00 PM (19:00 hrs)",
                 venue: savedEvent.venue || "Salón Jardín Los Laureles",
                 address: savedEvent.address || "Av. de las Palmas #420, Zona Residencial",
@@ -1064,6 +1101,13 @@
         // -----------------------------------------------------------------
         window.applyEventDetailsToUI = function() {
             const d = window.eventDetails;
+            const dateInfo = formatEventDateParts(d.eventDate);
+
+            document.title = `Cumpleaños de Mónica | ${dateInfo.fullSpanish}`;
+            document.getElementById('display-date-main').textContent = dateInfo.mainTitle;
+            document.getElementById('display-date-year').textContent = dateInfo.yearNumber;
+            document.getElementById('admin-subtitle-date').innerHTML = `Gestión en tiempo real &bull; ${dateInfo.fullSpanish}`;
+
             document.getElementById('display-welcome-msg').textContent = d.welcomeMsg;
             document.getElementById('display-time').textContent = d.time;
             document.getElementById('display-venue').textContent = d.venue;
@@ -1072,12 +1116,18 @@
             document.getElementById('display-dresscode').textContent = d.dresscode;
 
             document.getElementById('edit-welcome').value = d.welcomeMsg;
+            document.getElementById('edit-event-date').value = dateInfo.isoDate;
+            document.getElementById('edit-event-time24').value = d.eventTime24 || "19:00";
             document.getElementById('edit-time').value = d.time;
             document.getElementById('edit-venue').value = d.venue;
             document.getElementById('edit-address').value = d.address;
             document.getElementById('edit-map-link').value = d.mapLink;
             document.getElementById('edit-dresscode').value = d.dresscode;
             document.getElementById('edit-admin-password').value = d.adminPassword || "monica2712";
+
+            if (typeof window.updateCountdownTick === 'function') {
+                window.updateCountdownTick();
+            }
         };
 
         window.updateAdminStats = function() {
@@ -1227,8 +1277,9 @@
                 window.showSuccessPass(newRecord, recordId);
 
                 if (status === 'yes') {
+                    const dateInfo = formatEventDateParts(window.eventDetails.eventDate);
                     window.launchCelebrationConfetti();
-                    window.showToast("¡Asistencia confirmada! Nos vemos el 19 de diciembre.", "success");
+                    window.showToast(`¡Asistencia confirmada! Nos vemos el ${dateInfo.shortSpanish}.`, "success");
                 } else {
                     window.showToast("Hemos registrado tu respuesta. ¡Gracias por avisar a Mónica!", "info");
                 }
@@ -1251,8 +1302,13 @@
         window.saveEventSettings = async function(e) {
             e.preventDefault();
             const newPwd = document.getElementById('edit-admin-password').value.trim();
+            const pickedDate = document.getElementById('edit-event-date').value || window.eventDetails.eventDate || "2026-12-20";
+            const pickedTime24 = document.getElementById('edit-event-time24').value || window.eventDetails.eventTime24 || "19:00";
+
             const updated = {
                 welcomeMsg: document.getElementById('edit-welcome').value.trim() || window.eventDetails.welcomeMsg,
+                eventDate: pickedDate,
+                eventTime24: pickedTime24,
                 time: document.getElementById('edit-time').value.trim() || window.eventDetails.time,
                 venue: document.getElementById('edit-venue').value.trim() || window.eventDetails.venue,
                 address: document.getElementById('edit-address').value.trim() || window.eventDetails.address,
@@ -1324,7 +1380,7 @@
             const encodedUri = encodeURI(csvContent);
             const link = document.createElement("a");
             link.setAttribute("href", encodedUri);
-            link.setAttribute("download", "Invitados_Cumpleanos_Monica_19Dic2026.csv");
+            link.setAttribute("download", "Invitados_Cumpleanos_Monica_20Dic2026.csv");
             document.body.appendChild(link);
             link.click();
             document.body.removeChild(link);
@@ -1338,8 +1394,9 @@
             }
             const confirmed = window.guestsList.filter(g => g.status === 'yes');
             const totalPeople = confirmed.reduce((acc, cur) => acc + (Number(cur.totalPeople) || 1), 0);
+            const dateInfo = formatEventDateParts(window.eventDetails.eventDate);
 
-            let text = `🎂 *LISTA DE INVITADOS - CUMPLEAÑOS DE MÓNICA (19 DIC)* 🥂\n`;
+            let text = `🎂 *LISTA DE INVITADOS - CUMPLEAÑOS DE MÓNICA (${dateInfo.dayNumber} ${dateInfo.monthName.toUpperCase()})* 🥂\n`;
             text += `✅ *Total confirmados:* ${totalPeople} personas (${confirmed.length} registros)\n\n`;
 
             confirmed.forEach((g, idx) => {
@@ -1403,12 +1460,13 @@
             const badge = document.getElementById('pass-status-badge');
             const totalBox = document.getElementById('pass-total-people');
             const subtext = document.getElementById('pass-subtext');
+            const dateInfo = formatEventDateParts(window.eventDetails.eventDate);
 
             if (record.status === 'yes') {
                 badge.className = "inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 mb-1.5";
                 badge.innerHTML = '<i class="fa-solid fa-check-circle"></i> Asistencia Confirmada';
                 totalBox.textContent = record.totalPeople;
-                subtext.innerHTML = `¡Gracias por confirmar, <strong>${escapeHTML(record.name)}</strong>! Hemos reservado <strong>${record.totalPeople} ${record.totalPeople === 1 ? 'lugar' : 'lugares'}</strong> para celebrar con Mónica el <strong>19 de diciembre</strong>.`;
+                subtext.innerHTML = `¡Gracias por confirmar, <strong>${escapeHTML(record.name)}</strong>! Hemos reservado <strong>${record.totalPeople} ${record.totalPeople === 1 ? 'lugar' : 'lugares'}</strong> para celebrar con Mónica el <strong>${dateInfo.shortSpanish}</strong>.`;
             } else {
                 badge.className = "inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-rose-500/20 text-rose-300 border border-rose-400/30 mb-1.5";
                 badge.innerHTML = '<i class="fa-solid fa-heart"></i> Respuesta Registrada';
@@ -1428,16 +1486,28 @@
         window.downloadICS = function() {
             const venue = document.getElementById('display-venue').textContent;
             const address = document.getElementById('display-address').textContent;
+            const dateInfo = formatEventDateParts(window.eventDetails.eventDate);
+            const [year, month, day] = dateInfo.isoDate.split('-').map(Number);
+            const [hour, minute] = (window.eventDetails.eventTime24 || '19:00').split(':').map(Number);
+
+            const startDt = new Date(year, month - 1, day, hour || 19, minute || 0, 0);
+            const endDt = new Date(startDt.getTime() + 6 * 60 * 60 * 1000);
+
+            const fmtICS = (dt) => {
+                const pad = (n) => String(n).padStart(2, '0');
+                return `${dt.getFullYear()}${pad(dt.getMonth() + 1)}${pad(dt.getDate())}T${pad(dt.getHours())}${pad(dt.getMinutes())}00`;
+            };
+
             const icsContent = [
                 'BEGIN:VCALENDAR',
                 'VERSION:2.0',
                 'PRODID:-//Cumpleanos Monica//Invitacion Digital//ES',
                 'BEGIN:VEVENT',
-                'DTSTART:20261220T190000',
-                'DTEND:20261221T010000',
+                `DTSTART:${fmtICS(startDt)}`,
+                `DTEND:${fmtICS(endDt)}`,
                 'SUMMARY:Cumpleaños de Mónica 🎂🥂',
                 `LOCATION:${venue} - ${address}`,
-                'DESCRIPTION:¡Celebración de cumpleaños de Mónica! Código de vestimenta: Casual Elegante.',
+                `DESCRIPTION:¡Celebración de cumpleaños de Mónica! Código de vestimenta: ${window.eventDetails.dresscode}.`,
                 'END:VEVENT',
                 'END:VCALENDAR'
             ].join('\r\n');
@@ -1446,7 +1516,7 @@
             const url = URL.createObjectURL(blob);
             const link = document.createElement('a');
             link.href = url;
-            link.setAttribute('download', 'Cumpleanos_Monica_19Dic2026.ics');
+            link.setAttribute('download', `Cumpleanos_Monica_${dateInfo.isoDate}.ics`);
             document.body.appendChild(link);
             link.click();
             document.body.removeChild(link);
@@ -1534,9 +1604,12 @@
         }
 
         function startCountdown() {
-            const targetDate = new Date('2026-12-19T19:00:00').getTime();
+            window.updateCountdownTick = function() {
+                const dateInfo = formatEventDateParts(window.eventDetails && window.eventDetails.eventDate);
+                const [year, month, day] = dateInfo.isoDate.split('-').map(Number);
+                const [hour, minute] = ((window.eventDetails && window.eventDetails.eventTime24) || '19:00').split(':').map(Number);
 
-            function update() {
+                const targetDate = new Date(year, month - 1, day, hour || 19, minute || 0, 0).getTime();
                 const now = new Date().getTime();
                 const distance = targetDate - now;
 
@@ -1557,10 +1630,10 @@
                 document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
                 document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
                 document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
-            }
+            };
 
-            update();
-            setInterval(update, 1000);
+            window.updateCountdownTick();
+            setInterval(window.updateCountdownTick, 1000);
         }
 
         // Inicialización al cargar la página
